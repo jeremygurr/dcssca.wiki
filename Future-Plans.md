@@ -5,4 +5,4 @@ I have a fairly simple strategy that I think would do the trick. The inventory w
 
 Many common commands wouldn't be changed. For example: Wield a different item: wb. Read a scroll: rd. Still two keys for those kind of commands. However, the commands that operate over the entire inventory need one extra keystroke to specify the category. Inventory of wieldables item c: iwc. Drop wearable z: dWz. That's the only negative I see so far. For me the extra key stroke for these not super common commands is well worth avoiding the constant and tedious dropping I usually end up doing over the last half of the game.
 
-[Discussion of Inventory Expansion Feature]
+[[Discussion of Inventory Expansion Feature]]
