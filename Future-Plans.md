@@ -31,13 +31,21 @@ There will be more rare and super rare items, both good and bad, that will be mo
 
 Brilliance potions will be more rare, but maybe be stacked to boost the effect further, so that even low intelligence characters could identify some advanced items. Or an amplification scroll could be used (see below) in combination with the brilliance potion and / or identify scroll. 
 
-3/4 of the unique items can still be identified by wearing them, although some will be cursed, and a more rare remove curse will be required (see below). But 1/4 of them can't be equipped at all until they are identified. They will tend to have an extra perk beyond what the other 3/4 have, and will never be cursed. 
+3/4 of the unique items can still be identified by wearing them, although some will be cursed, and a more rare remove curse will be required (see below). But 1/4 of them can't be equipped at all until they are identified. They will tend to have an extra enchantment beyond what the other 3/4 have, and will never be cursed. 
 
 # Curse enhancement
 
+There will be two types of curses, light and heavy. Like before a cursed item can't be unequipped. Unlike before, the enchantments of a lightly cursed item are neutralized, until the item's curse is removed. So a +5 armour with poison resistance becomes a +0 armour without the resistance while it is cursed. It still has the base AC bonus and encumberance of the armour. A single remove curse scroll is usually sufficient to remove these curses.
+
+A heavily cursed item **reverses** the enchantments. A +9 gold dragon armour of +rP +rF +rC becomes a -9 gold dragon armour of -rP -rF -rC! They are also more difficult to remove. Like the identify scroll discussed above, if it fails to remove the curse, the scroll is not lost. The remove curse power is based on the invocations ability of the user. It doesn't take any invocations ability to use a remove curse scroll to remove a light curse. But a heavy curse can vary, based on the source of the curse, and rarity of the item that was discovered with the curse. 
+
+Mummy curses become more interesting in this context. A player that doesn't have a good source of removing curses may wish to avoid them entirely. But often there is great treasure available to those who can withstand the mummy's curses. When a mummy dies, an uncursed equipped item of the player becomes cursed (with a light curse, unless it is a late game more powerful mummy). Only equipped items can be cursed (unlike how things are now), avoiding the need to stash away items before attacking mummies. But it's also not a good idea to unequip as much as possible, because if there is nothing equipped that can be cursed when a mummy dies, the mummy is resurrected to a more powerful form (guardian mummy, greater mummy, etc, chosen randomly). 
+
 # Amplification scroll
 
-# Mummy curses more scary
+This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
+
+Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
 
 # Transmutation alterations
 
