@@ -50,3 +50,7 @@ Of course it is so rare that you may only see a few of them in a game. Probably 
 # Transmutation alterations
 
 I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
+
+# Traps enhancement
+
+For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
