@@ -57,7 +57,3 @@ I never liked the fact that no matter how big or small you were, you always tran
 
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
-# Magic potion
-
-Should give max MP, just like healing potions do for HP. I think this simplifies the game mechanic, and preserves the value of the potions even later in the game. If we end up with too many, we can find ways to scale them back. Maybe they are more common in early part of the game and steadily become less common outside of dungeon, for example, eliminating the chances that you will have 50 magic potions stored up to fight zot with. 
-
