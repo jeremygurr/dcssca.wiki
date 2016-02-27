@@ -12,6 +12,10 @@ Why not just have all wands have a charging rate, which is usually 0 (meaning th
 
 But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
 
+# Merge evocables into wands or scrolls
+
+Is there really a point in having a stone of tremors instead of just a wand or scroll of tremors? Ok so it add a tiny bit of flavor, but I'm not sure it's worth the complexity cost of multiple oddities that a new player must figure out how to use. If they were just scrolls, the new player would know that they were a one time use item that does what it says. When I pick up a sack of spiders, I have no idea if it is a one-time-use item, or if it recharges and I can use it multiple times. Even decks of cards are functionally the same as random effect wands. You could still use Nemelex's abilities to identify what the next few wand zaps will do, and there can still be different sets of random functions just like different decks. 
+
 # Remove wands of healing
 
 I have made potions of healing more powerful (always fully healing the player), but more rare. And there are so many abuse cases of wands of healing, that just getting rid of them simplifies a lot of these other proposals (such as the previous one about self-charging wands). But then what will a Deep Dwarf do without the wand of healing? Well they could start with say 3 healing potions, and then they'd have to do what they would normally do anyway, get onboard with Makleb or Ely or find some other way to get healing. They may need a little more buffing in other ways, at least for the early game, to compensate, but I think it's not all that different from what they had to do otherwise. 
