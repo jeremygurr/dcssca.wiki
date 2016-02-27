@@ -59,3 +59,4 @@ Also, I'd like them to function the way that summons do, where they drain mana o
 
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
+Teleportation traps are useful and interesting, as well as shaft traps. So they can stay as is. I'm not sure about the rest though...
