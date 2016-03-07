@@ -1,5 +1,9 @@
 Go to this page to [[Discuss Future Plans]].
 
+# Game difficulty levels
+
+Easy, Normal, and Hard. Normal would be exactly like it is now. Easy would have lower chance of out of depth monsters, a higher starting health and mana, and increased gold amounts spawned. Hard would be the opposite :)
+
 # Experimental features option page at game startup
 
 Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
