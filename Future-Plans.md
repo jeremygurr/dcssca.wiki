@@ -2,6 +2,8 @@ To discuss these ideas, go here: [[Discuss Future Plans]].
 
 # Game difficulty levels
 
+*Already implemented on v2 branch, but not pushed yet*
+
 Easy, Normal, and Hard. Normal would be exactly like it is now. Easy would have lower chance of out of depth monsters, a higher starting health and mana, more healing potions spawned, player starts with a healing potion, and increased gold amounts spawned. Hard would be the opposite :). Of course the scores at the end would need to say which difficulty level they played at. Maybe just a different ranking for each difficulty level.
 
 # Altar destruction
