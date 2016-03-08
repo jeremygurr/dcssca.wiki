@@ -49,6 +49,8 @@ Of course it is so rare that you may only see a few of them in a game. Probably 
 
 Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
 
+I'm waiting to implement this until I find someone that likes to play this version, but really doesn't like one particular change. Then I might make that change into an option they can turn off. Otherwise it's not worth the effort. 
+
 # Merge rods into wands
 
 There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
