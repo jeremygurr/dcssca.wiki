@@ -1,4 +1,4 @@
-Go to this page to [[Discuss Future Plans]].
+To discuss these ideas, go here: [[Discuss Future Plans]].
 
 # Game difficulty levels
 
