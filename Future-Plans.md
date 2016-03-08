@@ -2,7 +2,15 @@ Go to this page to [[Discuss Future Plans]].
 
 # Game difficulty levels
 
-Easy, Normal, and Hard. Normal would be exactly like it is now. Easy would have lower chance of out of depth monsters, a higher starting health and mana, more healing potions spawned, player starts with a healing potion, and increased gold amounts spawned. Hard would be the opposite :). Of course the scores at the end would need to say which difficulty level they played at. 
+Easy, Normal, and Hard. Normal would be exactly like it is now. Easy would have lower chance of out of depth monsters, a higher starting health and mana, more healing potions spawned, player starts with a healing potion, and increased gold amounts spawned. Hard would be the opposite :). Of course the scores at the end would need to say which difficulty level they played at. Maybe just a different ranking for each difficulty level.
+
+# Altar destruction
+
+Destroying an alter will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
+
+# Ghost drops
+
+Upon killing a ghost, it drops some of the items it was carrying when it died, randomly chosen. Maybe ghosts could be made harder to compensate. I think this would pose an interesting challenge for those brave enough to go ghost hunting. I also think that ghosts should probably appear later in the game, and especially around "haunted" areas, such as special vaults or the tomb and crypt. 
 
 # Experimental features option page at game startup
 
