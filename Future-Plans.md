@@ -12,26 +12,6 @@ Destroying an alter will bring that god's wrath down upon you, but in exchange, 
 
 Upon killing a ghost, it drops some of the items it was carrying when it died, randomly chosen. Ghosts would be more difficult to kill. I think this would pose an interesting challenge for those brave enough to go ghost hunting. Ghosts would appear much more rarely, most commonly around "haunted" areas, such as special vaults or the tomb and crypt. But it would be more common to come across grave stones which can be destroyed to summon a ghost. 
 
-# Experimental features option page at game startup
-
-Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
-
-# Merge rods into wands
-
-There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
-
-Why not just have all wands have a charging rate, which is usually 0 (meaning they don't charge up on their own at all), but in some rare cases you find a wand that has a charge rate of +1 or even +2 (maybe one out of 20 or even 50 chance). A recharge scroll used on a self-charging wand would increase it's charging rate, instead of actually recharging it. 
-
-But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
-
-# Merge evocables into wands or scrolls
-
-Is there really a point in having a stone of tremors instead of just a wand or scroll of tremors? Ok so it add a tiny bit of flavor, but I'm not sure it's worth the complexity cost of multiple oddities that a new player must figure out how to use. If they were just scrolls, the new player would know that they were a one time use item that does what it says. When I pick up a sack of spiders, I have no idea if it is a one-time-use item, or if it recharges and I can use it multiple times. Even decks of cards are functionally the same as random effect wands. You could still use Nemelex's abilities to identify what the next few wand zaps will do, and there can still be different sets of random functions just like different decks. 
-
-# Remove wands of healing
-
-I have made potions of healing more powerful (always fully healing the player), but more rare. And there are so many abuse cases of wands of healing, that just getting rid of them simplifies a lot of these other proposals (such as the previous one about self-charging wands). But then what will a Deep Dwarf do without the wand of healing? Well they could start with say 3 healing potions, and then they'd have to do what they would normally do anyway, get onboard with Makleb or Ely or find some other way to get healing. They may need a little more buffing in other ways, at least for the early game, to compensate, but I think it's not all that different from what they had to do otherwise. 
-
 # Eliminate door dancing
 
 If a monster is adjacent to a door, the player can't close it. Problem solved. No more opening and closing doors until the player heals.
@@ -64,6 +44,26 @@ Mummy curses become more interesting in this context. A player that doesn't have
 This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
 
 Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
+
+# Experimental features option page at game startup
+
+Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
+
+# Merge rods into wands
+
+There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
+
+Why not just have all wands have a charging rate, which is usually 0 (meaning they don't charge up on their own at all), but in some rare cases you find a wand that has a charge rate of +1 or even +2 (maybe one out of 20 or even 50 chance). A recharge scroll used on a self-charging wand would increase it's charging rate, instead of actually recharging it. 
+
+But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
+
+# Merge evocables into wands or scrolls
+
+Is there really a point in having a stone of tremors instead of just a wand or scroll of tremors? Ok so it add a tiny bit of flavor, but I'm not sure it's worth the complexity cost of multiple oddities that a new player must figure out how to use. If they were just scrolls, the new player would know that they were a one time use item that does what it says. When I pick up a sack of spiders, I have no idea if it is a one-time-use item, or if it recharges and I can use it multiple times. Even decks of cards are functionally the same as random effect wands. You could still use Nemelex's abilities to identify what the next few wand zaps will do, and there can still be different sets of random functions just like different decks. 
+
+# Remove wands of healing
+
+I have made potions of healing more powerful (always fully healing the player), but more rare. And there are so many abuse cases of wands of healing, that just getting rid of them simplifies a lot of these other proposals (such as the previous one about self-charging wands). But then what will a Deep Dwarf do without the wand of healing? Well they could start with say 3 healing potions, and then they'd have to do what they would normally do anyway, get onboard with Makleb or Ely or find some other way to get healing. They may need a little more buffing in other ways, at least for the early game, to compensate, but I think it's not all that different from what they had to do otherwise. 
 
 # Transmutation alterations
 
