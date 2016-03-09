@@ -83,20 +83,20 @@ So to clarify further:
 
 for simplicity, say damage caused by a particular spell = Fire Magic power
 
-Fire Magic -> Fire Magic Power
-0 -> 1.0
-1 -> 1.2
-2 -> 1.6
-3 -> 2.0
-4 -> 2.5
-5 -> 3.2
-6 -> 4.0
-10 -> 10
-15 -> 32
-18 -> 64
-20 -> 102
-24 -> 256
-27 -> 512
+    Fire Magic -> Fire Magic Power
+    0 -> 1.0
+    1 -> 1.2
+    2 -> 1.6
+    3 -> 2.0
+    4 -> 2.5
+    5 -> 3.2
+    6 -> 4.0
+    10 -> 10
+    15 -> 32
+    18 -> 64
+    20 -> 102
+    24 -> 256
+    27 -> 512
 
 Every level up kicks up the damage 26%, with no diminishing return. 
 
