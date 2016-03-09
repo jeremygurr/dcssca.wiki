@@ -75,6 +75,31 @@ Because a player primarily gains experience through killing monsters, there is a
 
 Piety for some gods will still come from killing monsters, but for others killing monsters will be completely unnecessary. Conceivably, there could be competitions to see who can beat the game with the least number of kills. Some gods could even get more interesting by reducing piety for killing monsters (Ely maybe). The longer you go between killing monsters for some, the higher your piety gain. 
 
+# Geometric scaling for most attributes and skills
+
+I'm thinking of something like this: 6 strength should have twice the impact on how much damage you do with a weapon as 3 strength. 9 strength = twice what 6 strength would do. 12 strength would then be 8 times the effect of having 3 strength. 24 strength would have 128 times the damage of 3 strength. This eliminates any diminishing returns for boosting those attributes. Gaining strength / dex / int, will always matter in a significant way. The same applies to skill levels. Now gaining skills will still have a diminishing return as it will cost exponentially more experience for each new level. 
+
+So to clarify further: 
+
+for simplicity, say damage caused by a particular spell = Fire Magic power
+
+Fire Magic -> Fire Magic Power
+0 -> 1.0
+1 -> 1.2
+2 -> 1.6
+3 -> 2.0
+4 -> 2.5
+5 -> 3.2
+6 -> 4.0
+10 -> 10
+15 -> 32
+18 -> 64
+20 -> 102
+24 -> 256
+27 -> 512
+
+Every level up kicks up the damage 26%, with no diminishing return. 
+
 # Transmutation alterations
 
 I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
