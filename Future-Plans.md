@@ -109,6 +109,42 @@ for simplicity, say damage caused by a particular spell = Fire Magic power
 
 Every level up kicks up the damage 26%, with no diminishing return. Even late in the game, each level up is meaningful. At the same time, it should be quite difficult to max out more than a few skills over the course of an extended game. 
 
+Most attributes and skills I think would follow this 2^(x/3) pattern. Spell levels however, should translate into a steeper scale, maybe a 4^x kind.
+
+    Spell level -> Spell difficulty
+    1 -> 4
+    2 -> 16
+    3 -> 64
+    ...
+    9 -> 262144
+
+Chance of casting it successfully would be (spell power)/(spell power + spell difficulty). Say spell power was skill power * int power
+
+    Skill, Intelligence -> success rate for level 4 spell
+    0, 0 -> 1.2%
+    0, 2 -> 1.9%
+    0, 5 -> 3.7%
+    0, 10 -> 11%
+    2, 10 -> 16%
+    5, 10 -> 28%
+    10, 10 -> 55%
+    15, 10 -> 79%
+    20, 10 -> 92%
+    25, 10 -> 97%
+
+    Skill, Int -> success rate for level 9 spell
+    10, 10 -> 0.5%
+    15, 10 -> 1.6%
+    15, 15 -> 4.9%
+    20, 20 -> 34%
+    21, 20 -> 39%
+    21, 21 -> 45%
+    25, 25 -> 84%
+    25, 26 -> 86%
+    27, 27 -> 93%
+
+Notice how at any position along the scale, incrementing the factors by one or two still made a noticeable difference in the outcome. 
+
 # Transmutation alterations
 
 I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
