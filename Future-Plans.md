@@ -83,7 +83,7 @@ So to clarify further:
 
 for simplicity, say damage caused by a particular spell = Fire Magic power
 
-    Fire Magic -> Fire Magic Power
+    Fire Magic -> Fire Magic Power = Damage caused by spell
     0 -> 1.0
     1 -> 1.2
     2 -> 1.6
