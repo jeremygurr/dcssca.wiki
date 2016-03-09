@@ -91,14 +91,23 @@ for simplicity, say damage caused by a particular spell = Fire Magic power
     4 -> 2.5
     5 -> 3.2
     6 -> 4.0
+    7 -> 5.0
+    8 -> 6.3
+    9 -> 8
     10 -> 10
+    ...
     15 -> 32
-    18 -> 64
+    ...
     20 -> 102
+    21 -> 128
+    22 -> 161
+    23 -> 203
     24 -> 256
+    25 -> 323
+    26 -> 406
     27 -> 512
 
-Every level up kicks up the damage 26%, with no diminishing return. 
+Every level up kicks up the damage 26%, with no diminishing return. Even late in the game, each level up is meaningful. At the same time, it should be quite difficult to max out more than a few skills over the course of an extended game. 
 
 # Transmutation alterations
 
