@@ -21,7 +21,7 @@ Some ideas for it:
     amp + amp: amplify the next 3 items used or amp 1 item 9 times instead of 3.
     amp + haste: permanent speed up of character?
 
-# Reverse scroll
+## Reverse scroll
 
 kind of like the amp scroll, but reversing the effects of the next item used. More common than amp scrolls, but still fairly rare. 
 
@@ -42,27 +42,27 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     rev + amnesia: learn a random spell?
     rev + cure: confusion + poison
 
-# Improved acquirement
+## Improved acquirement
 
 After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
 
-# Altar destruction
+## Altar destruction
 
 Destroying an altar will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
 
-# Ghost drops
+## Ghost drops
 
 Upon killing a ghost, it drops some of the items it was carrying when it died, randomly chosen. Ghosts would be more difficult to kill. I think this would pose an interesting challenge for those brave enough to go ghost hunting. Ghosts would appear much more rarely, most commonly around "haunted" areas, such as special vaults or the tomb and crypt. But it would be more common to come across grave stones which can be destroyed to summon a ghost. 
 
-# Eliminate door dancing
+## Eliminate door dancing
 
 If a monster is adjacent to a door, the player can't close it. Problem solved. No more opening and closing doors until the player heals.
 
-# Eliminate stair dancing
+## Eliminate stair dancing
 
 Hmm... a bit more extreme, but might be fun to try. What if monsters could freely follow you up and down the stairs, as long as they saw you go up them first? No more escaping to the stairs. This would change gameplay considerably for most of us. Good or bad? I have no idea yet.
 
-# Expansion of identification mini game
+## Expansion of identification mini game
 
 Identification becomes pointless after about halfway through the game, with identify scrolls nearly worthless. I think that can be changed in a fun way to carry through all the way to the end of a 15 rune run. Here's a crude outline of some ideas I've had:
 Identity scrolls don't always work. For the main beginning usages, they will always work. But occasionally there will be a powerful unique item, that requires more "identification power". Identification power is based purely on the players intelligence, enabling those with lower intelligence to quaff a brilliance potion if necessary to identify some of the harder items. But I'm not talking about a scrolls being lost when failing, like they were long ago. If you attempt to identify something that's out of your league, the game will tell you that you aren't yet smart enough to do that, but the identify scroll will remain in your inventory. 
@@ -73,7 +73,7 @@ Brilliance potions will be more rare, but may be stacked to boost the effect fur
 
 3/4 of the unique items can still be identified by wearing them, although some will be cursed, and a more rare remove curse will be required (see below). But 1/4 of them can't be equipped at all until they are identified. They will tend to have an extra enchantment beyond what the other 3/4 have, and will never be cursed. 
 
-# Curse enhancement
+## Curse enhancement
 
 There will be two types of curses, light and heavy. Like before a cursed item can't be unequipped. Unlike before, the enchantments of a lightly cursed item are neutralized, until the item's curse is removed. So a +5 armour with poison resistance becomes a +0 armour without the resistance while it is cursed. It still has the base AC bonus and encumberance of the armour. A single remove curse scroll is usually sufficient to remove these curses.
 
@@ -81,17 +81,17 @@ A heavily cursed item **reverses** the enchantments. A +9 gold dragon armour of 
 
 Mummy curses become more interesting in this context. A player that doesn't have a good source of removing curses may wish to avoid them entirely. But often there is great treasure available to those who can withstand the mummy's curses. When a mummy dies, an uncursed **EQUIPMENT SLOT** of the player becomes cursed (with a light curse, unless it is a late game more powerful mummy). As soon as you equip something to that slot, it becomes cursed. So just dropping your items beforehand no longer has any benefit. But it would likely not happen with every mummy death, maybe 1/3 on average. 
 
-# Experimental features option page at game startup
+## Experimental features option page at game startup
 
 Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
 
 I'm waiting to implement this until I find someone that likes to play this version, but really doesn't like one particular change. Then I might make that change into an option they can turn off. Otherwise it's not worth the effort. 
 
-# Make abyss more of a challenge for late game players
+## Make abyss more of a challenge for late game players
 
 Possibly add more depth to the abyss (is it infinite anyway?), with harder challenges the deeper you go, so that being cast into the abyss late game is actually pretty scary still. 
 
-# Merge rods into wands
+## Merge rods into wands
 
 There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
 
@@ -99,25 +99,31 @@ Why not just have all wands have a charging rate, which is usually 0 (meaning th
 
 But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
 
-# Merge evocables into wands or scrolls (not sure about this one yet)
+## Merge evocables into wands or scrolls (not sure about this one yet)
 
 Is there really a point in having a stone of tremors instead of just a wand or scroll of tremors? Ok so it add a tiny bit of flavor, but I'm not sure it's worth the complexity cost of multiple oddities that a new player must figure out how to use. If they were just scrolls, the new player would know that they were a one time use item that does what it says. When I pick up a sack of spiders, I have no idea if it is a one-time-use item, or if it recharges and I can use it multiple times. Even decks of cards are functionally the same as random effect wands. You could still use Nemelex's abilities to identify what the next few wand zaps will do, and there can still be different sets of random functions just like different decks. 
 
-# Remove wands of healing
+## Remove wands of healing
 
 I have made potions of healing more powerful (always fully healing the player), but more rare. And there are so many abuse cases of wands of healing, that just getting rid of them simplifies a lot of these other proposals (such as the previous one about self-charging wands). But then what will a Deep Dwarf do without the wand of healing? Well they could start with say 3 healing potions, and then they'd have to do what they would normally do anyway, get onboard with Makleb or Ely or find some other way to get healing. They may need a little more buffing in other ways, at least for the early game, to compensate, but I think it's not all that different from what they had to do otherwise. 
 
-# Experience rework
+## Transmutation alterations
 
-Because a player primarily gains experience through killing monsters, there is always the fear of grinding to get to higher experience levels, and a lot of limitations have been added to crawl in an attempt to mitigate this. So no longer will players get experience from kills. Experience will come from reaching new levels and branches in the dungeon, and from quaffing potions and fountains of experience (which will be more common than they are now). Potions of experience will give experience based on the difficulty of the branch level they drink it on, encouraging delaying consuming the potion for as long as possible, creating a natural challenge as a player rushes to get as deep as possible with the lowest amount of experience. Fountains of experience will be fixed in place, however, so a player should just drink those at the first opportunity. No longer do we have to worry about players hanging around in a level for too long, trying to get more experience. Of course potions of experience are generated once when the level is generated, and are never dropped by monsters, so there is no chance of grinding monsters for experience. 
+I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
 
-Piety for some gods will still come from killing monsters, but for others killing monsters will be completely unnecessary. Conceivably, there could be competitions to see who can beat the game with the least number of kills. Some gods could even get more interesting by reducing piety for killing monsters (Ely maybe). The longer you go between killing monsters for some, the higher your piety gain. 
+Also, I'd like them to function the way that summons do, where they drain mana over their use, lasting as long as your mana does, scaling with your spell power. 
 
 *************************************
 # Version 3
 *************************************
 
-# Geometric scaling for most attributes and skills
+## Experience rework
+
+Because a player primarily gains experience through killing monsters, there is always the fear of grinding to get to higher experience levels, and a lot of limitations have been added to crawl in an attempt to mitigate this. So no longer will players get experience from kills. Experience will come from reaching new levels and branches in the dungeon, and from quaffing potions and fountains of experience (which will be more common than they are now). Potions of experience will give experience based on the difficulty of the branch level they drink it on, encouraging delaying consuming the potion for as long as possible, creating a natural challenge as a player rushes to get as deep as possible with the lowest amount of experience. Fountains of experience will be fixed in place, however, so a player should just drink those at the first opportunity. No longer do we have to worry about players hanging around in a level for too long, trying to get more experience. Of course potions of experience are generated once when the level is generated, and are never dropped by monsters, so there is no chance of grinding monsters for experience. 
+
+Piety for some gods will still come from killing monsters, but for others killing monsters will be completely unnecessary. Conceivably, there could be competitions to see who can beat the game with the least number of kills. Some gods could even get more interesting by reducing piety for killing monsters (Ely maybe). The longer you go between killing monsters for some, the higher your piety gain. 
+
+## Geometric scaling for most attributes and skills
 
 I'm thinking of something like this: 6 strength should have twice the impact on how much damage you do with a weapon as 3 strength. 9 strength = twice what 6 strength would do. 12 strength would then be 8 times the effect of having 3 strength. 24 strength would have 128 times the damage of 3 strength. This eliminates any diminishing returns for boosting those attributes. Gaining strength / dex / int, will always matter in a significant way. The same applies to skill levels. Now gaining skills will still have a diminishing return as it will cost exponentially more experience for each new level. 
 
@@ -187,19 +193,13 @@ Chance of casting it successfully would be (spell power)/(spell power + spell di
 
 Notice how at any position along the scale, incrementing the factors by one or two still made a noticeable difference in the outcome. 
 
-# Transmutation alterations
-
-I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
-
-Also, I'd like them to function the way that summons do, where they drain mana over their use, lasting as long as your mana does, scaling with your spell power. 
-
-# Traps enhancement
+## Traps enhancement
 
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
 Teleportation traps are useful and interesting, as well as shaft traps. So they can stay as is. I'm not sure about the rest though...
 
-# Add stamina
+## Add stamina
 
 This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
 
