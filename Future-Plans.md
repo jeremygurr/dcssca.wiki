@@ -1,5 +1,43 @@
 To discuss these ideas, go here: [[Discuss Future Plans]].
 
+# Amplification scroll
+
+This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
+
+Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
+
+Some ideas for it:
+amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase charging rate of a self-charging wand (replacements for rods in this version).
+amp + cure mutation potion: cures all mutations
+amp + beneficial mutation: 3 good mutations
+amp + cure potion: 
+amp + acquirement: get 3 items instead of 1
+amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
+amp + amp: amplify the next 3 items used
+
+# Reverse scroll
+
+kind of like the amp scroll, but reversing the effects of the next item used. More common than amp scrolls, but still fairly rare. 
+
+rev + cure mutation: gives you a bunch of mutations (like drinking a mutation potion, probably not a great idea). 
+rev + mutation: same as a cure mutation
+amp + rev + mutation: cure all mutations
+rev + healing potion: instant death, at least on hard mode. Other modes would maybe reduce you to 1 HP.
+rev + teleport scroll: temporary stasis, or it could teleport all visible monsters 
+rev + poison: temporary regeneration boost
+rev + degeneration: temporary stat boost
+rev + acquirement: produces a amp scroll
+rev + identify: unidentify everything 
+rev + remove curse: curses all items
+rev + wand of random effect: changes the wand to always execute one effect
+rev + wand of polymorph: clones the target
+rev + invisibility: corona effect
+
+
+# Improved acquirement
+
+After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
+
 # Altar destruction
 
 Destroying an alter will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
@@ -34,12 +72,6 @@ There will be two types of curses, light and heavy. Like before a cursed item ca
 A heavily cursed item **reverses** the enchantments. A +9 gold dragon armour of +rP +rF +rC becomes a -9 gold dragon armour of -rP -rF -rC! They are also more difficult to remove. Like the identify scroll discussed above, if it fails to remove the curse, the scroll is not lost. The remove curse power is based on the invocations ability of the user. It doesn't take any invocations ability to use a remove curse scroll to remove a light curse. But a heavy curse can vary, based on the source of the curse, and rarity of the item that was discovered with the curse. 
 
 Mummy curses become more interesting in this context. A player that doesn't have a good source of removing curses may wish to avoid them entirely. But often there is great treasure available to those who can withstand the mummy's curses. When a mummy dies, an uncursed **EQUIPMENT SLOT** of the player becomes cursed (with a light curse, unless it is a late game more powerful mummy). As soon as you equip something to that slot, it becomes cursed. So just dropping your items beforehand no longer has any benefit. But it would likely not happen with every mummy death, maybe 1/3 on average. 
-
-# Amplification scroll
-
-This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
-
-Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
 
 # Experimental features option page at game startup
 
@@ -150,3 +182,8 @@ Also, I'd like them to function the way that summons do, where they drain mana o
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
 Teleportation traps are useful and interesting, as well as shaft traps. So they can stay as is. I'm not sure about the rest though...
+
+# Add stamina
+
+This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
+
