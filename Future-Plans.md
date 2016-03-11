@@ -7,7 +7,8 @@ This is a rare scroll that, when read, amplifies the next item used (scroll, pot
 Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
 
 Some ideas for it:
-    amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase     charging rate of a self-charging wand (replacements for rods in this version).
+
+    amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase charging rate of a self-charging wand (replacements for rods in this version).
     amp + cure mutation potion: cures all mutations
     amp + beneficial mutation: 3 good mutations
     amp + cure potion: 
