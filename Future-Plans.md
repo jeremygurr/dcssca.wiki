@@ -1,5 +1,9 @@
 To discuss these ideas, go here: [[Discuss Future Plans]].
 
+----------------------------
+Version 2
+----------------------------
+
 # Amplification scroll
 
 This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
@@ -44,7 +48,7 @@ After reading a scroll of acquirement, a list of 10 random items is presented, a
 
 # Altar destruction
 
-Destroying an alter will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
+Destroying an altar will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
 
 # Ghost drops
 
