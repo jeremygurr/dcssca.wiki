@@ -9,12 +9,13 @@ Of course it is so rare that you may only see a few of them in a game. Probably 
 Some ideas for it:
 
     amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase charging rate of a self-charging wand (replacements for rods in this version).
-    amp + cure mutation potion: cures all mutations
+    amp + cure mutation potion: cures all mutations, or cures only bad ones
     amp + beneficial mutation: 3 good mutations
-    amp + cure potion: 
+    amp + cure potion: cures all negative mutations
     amp + acquirement: get 3 items instead of 1
     amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
-    amp + amp: amplify the next 3 items used
+    amp + amp: amplify the next 3 items used or amp 1 item 9 times instead of 3.
+    amp + haste: permanent speed up of character?
 
 # Reverse scroll
 
@@ -31,9 +32,12 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     rev + identify: unidentify everything 
     rev + remove curse: curses all items
     rev + wand of random effect: changes the wand to always execute one effect
-    rev + wand of polymorph: clones the target
+    rev + wand of polymorph: clones the target creature
     rev + invisibility: corona effect
-    
+    rev + berserk: clarity, stasis
+    rev + amnesia: learn a random spell?
+    rev + cure: confusion + poison
+
 # Improved acquirement
 
 After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
