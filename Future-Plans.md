@@ -1,8 +1,8 @@
 To discuss these ideas, go here: [[Discuss Future Plans]].
 
-----------------------------
+*************************************
 Version 2
-----------------------------
+*************************************
 
 # Amplification scroll
 
