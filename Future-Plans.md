@@ -83,6 +83,10 @@ Ideally most of these features would be selectable when starting a game with thi
 
 I'm waiting to implement this until I find someone that likes to play this version, but really doesn't like one particular change. Then I might make that change into an option they can turn off. Otherwise it's not worth the effort. 
 
+# Make abyss more of a challenge for late game players
+
+Possibly add more depth to the abyss (is it infinite anyway?), with harder challenges the deeper you go, so that being cast into the abyss late game is actually pretty scary still. 
+
 # Merge rods into wands
 
 There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
@@ -91,7 +95,7 @@ Why not just have all wands have a charging rate, which is usually 0 (meaning th
 
 But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
 
-# Merge evocables into wands or scrolls
+# Merge evocables into wands or scrolls (not sure about this one yet)
 
 Is there really a point in having a stone of tremors instead of just a wand or scroll of tremors? Ok so it add a tiny bit of flavor, but I'm not sure it's worth the complexity cost of multiple oddities that a new player must figure out how to use. If they were just scrolls, the new player would know that they were a one time use item that does what it says. When I pick up a sack of spiders, I have no idea if it is a one-time-use item, or if it recharges and I can use it multiple times. Even decks of cards are functionally the same as random effect wands. You could still use Nemelex's abilities to identify what the next few wand zaps will do, and there can still be different sets of random functions just like different decks. 
 
