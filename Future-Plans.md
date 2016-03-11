@@ -7,33 +7,32 @@ This is a rare scroll that, when read, amplifies the next item used (scroll, pot
 Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
 
 Some ideas for it:
-amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase charging rate of a self-charging wand (replacements for rods in this version).
-amp + cure mutation potion: cures all mutations
-amp + beneficial mutation: 3 good mutations
-amp + cure potion: 
-amp + acquirement: get 3 items instead of 1
-amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
-amp + amp: amplify the next 3 items used
+    amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase     charging rate of a self-charging wand (replacements for rods in this version).
+    amp + cure mutation potion: cures all mutations
+    amp + beneficial mutation: 3 good mutations
+    amp + cure potion: 
+    amp + acquirement: get 3 items instead of 1
+    amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
+    amp + amp: amplify the next 3 items used
 
 # Reverse scroll
 
 kind of like the amp scroll, but reversing the effects of the next item used. More common than amp scrolls, but still fairly rare. 
 
-rev + cure mutation: gives you a bunch of mutations (like drinking a mutation potion, probably not a great idea). 
-rev + mutation: same as a cure mutation
-amp + rev + mutation: cure all mutations
-rev + healing potion: instant death, at least on hard mode. Other modes would maybe reduce you to 1 HP.
-rev + teleport scroll: temporary stasis, or it could teleport all visible monsters 
-rev + poison: temporary regeneration boost
-rev + degeneration: temporary stat boost
-rev + acquirement: produces a amp scroll
-rev + identify: unidentify everything 
-rev + remove curse: curses all items
-rev + wand of random effect: changes the wand to always execute one effect
-rev + wand of polymorph: clones the target
-rev + invisibility: corona effect
-
-
+    rev + cure mutation: gives you a bunch of mutations (like drinking a mutation potion, probably not a great idea). 
+    rev + mutation: same as a cure mutation
+    amp + rev + mutation: cure all mutations
+    rev + healing potion: instant death, at least on hard mode. Other modes would maybe reduce you to 1 HP.
+    rev + teleport scroll: temporary stasis, or it could teleport all visible monsters 
+    rev + poison: temporary regeneration boost
+    rev + degeneration: temporary stat boost
+    rev + acquirement: produces a amp scroll
+    rev + identify: unidentify everything 
+    rev + remove curse: curses all items
+    rev + wand of random effect: changes the wand to always execute one effect
+    rev + wand of polymorph: clones the target
+    rev + invisibility: corona effect
+    
 # Improved acquirement
 
 After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
