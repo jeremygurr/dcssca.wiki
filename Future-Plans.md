@@ -62,6 +62,12 @@ If a monster is adjacent to a door, the player can't close it. Problem solved. N
 
 Hmm... a bit more extreme, but might be fun to try. What if monsters could freely follow you up and down the stairs, as long as they saw you go up them first? No more escaping to the stairs. This would change gameplay considerably for most of us. Good or bad? I have no idea yet.
 
+## Haste potion, wand of hasting
+
+Feels like a debuff here would be nice, and add a little more flavor. These effectively replace the hasting spell, but I'd rather distinguish them more. Haste potion will improve all movement speeds, but will reduce accuracy and spell potency a little. It's inverted form slows you down a bit, but in exchange you have higher accuracy and spell potency. 
+
+The wand will only affect movement speed. Attack speed will be normal. 
+
 ## Expansion of identification mini game
 
 Identification becomes pointless after about halfway through the game, with identify scrolls nearly worthless. I think that can be changed in a fun way to carry through all the way to the end of a 15 rune run. Here's a crude outline of some ideas I've had:
