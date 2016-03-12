@@ -79,6 +79,10 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     target an item in inventory or a creature, and they will be duplicated. Of course, reading a scroll of 
     amplification before reading this scroll will cause 3 more of the target to be created instead of 1. The
     player can also target themselves, creating a friendly version that will fight alongside the player. 
+    Inverted form of this will collapse all duplicates of item down to one (handy for monsters that clone
+    themselves, but will also apply to a pack of wolves, that can be converted into a single wolf). 
+    Replication scrolls can't replicate Replication Scrolls or Amplification Scrolls, otherwise with 3 of
+    each you'd have an unlimited supply.
 
 - Scroll of Returning
 
