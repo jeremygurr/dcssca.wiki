@@ -89,6 +89,13 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     your current position is remembered, and a one time ability added that will instantly transport you back
     to that position, no matter where you are. 
 
+- Potion of Darkness
+
+- Potion of Patience
+
+- Potion of Poison Vulnerability
+
+
 ## Improved acquirement
 
 After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
