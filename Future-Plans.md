@@ -25,22 +25,54 @@ Some ideas for it:
 
 kind of like the amp scroll, but reversing the effects of the next item used. More common than amp scrolls, but still fairly rare. 
 
-    rev + cure mutation: gives you a bunch of mutations (like drinking a mutation potion, probably not a great idea). 
-    rev + mutation: same as a cure mutation
-    amp + rev + mutation: cure all mutations
-    rev + healing potion: instant death, at least on hard mode. Other modes would maybe reduce you to 1 HP.
-    rev + teleport scroll: temporary stasis, or it could teleport all visible monsters 
-    rev + poison: temporary regeneration boost
-    rev + degeneration: temporary stat boost
-    rev + acquirement: produces a amp scroll
-    rev + identify: unidentify everything 
-    rev + remove curse: curses all items
-    rev + wand of random effect: changes the wand to always execute one effect
-    rev + wand of polymorph: clones the target creature
-    rev + invisibility: corona effect
-    rev + berserk: clarity, stasis
-    rev + amnesia: learn a random spell?
-    rev + cure: confusion + poison
+    inv + cure mutation: gives you a bunch of mutations (like drinking a mutation potion, probably not a great idea). 
+    inv + mutation: same as a cure mutation
+    inv + silence: immunity to silence
+    inv + noise: increases stealth
+    inv + summoning: abjure all creatures in LOS
+    amp + inv + mutation: cure all mutations
+    inv + healing potion: instant death, at least on hard mode. Other modes would maybe reduce you to 1 HP.
+    inv + teleport scroll: teleport all visible monsters 
+    inv + blink scroll: blink a monster in LOS to anywhere else
+    inv + poison: temporary regeneration boost
+    inv + degeneration: temporary stat boost
+    inv + acquirement: produces a amp scroll
+    inv + identify: unidentify everything 
+    inv + remove curse: curses all items
+    inv + wand of random effect: changes the wand to always execute one effect
+    inv + wand of polymorph: clones the target creature
+    inv + invisibility: corona effect
+    inv + berserk: clarity, stasis, slow movement?
+    inv + amnesia: learn a random spell?
+    inv + cure: confusion or poison
+
+## Other new scrolls and potions
+
+- Scroll of Briars
+    choose a smite targeted empty square, and a wall of briars will be formed in a line, perpendicular to the
+    line between you and the targeted square, extending until they touch walls. The briars can be destroyed
+    by monsters, but it will take a few turns. Ranged attackers can still shoot through them, just like with
+    normal bushes.
+
+- Scroll of Displacement
+    swap places with a smite-targetted creature. Basically a weaker form of the blink scroll, but has some 
+    interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
+    by summons (which blink can't). 
+
+- Scroll of Karma
+    applies an enchantment to all creatures in LOS, including the player. While this enchantment is in effect, 
+    anything a creature does to another, will be reflected back on it. If a player heals a creature, the player
+    also gets healed. If a monster shoots a needle of sleeping at the player, a needle of sleeping also has a
+    chance of hitting the monster (although they can dodge it, just like the player). 
+
+- Scroll of Replication
+    target an item in inventory or a creature, and they will be duplicated. Of course, reading a scroll of 
+    amplification before reading this scroll will cause 3 more of the target to be created instead of 1. The
+    player can also target themselves, creating a friendly version that will fight alongside the player. 
+
+- Scroll of Returning
+    your current position is remembered, and a one time ability added that will instantly transport you back
+    to that position, no matter where you are. 
 
 ## Improved acquirement
 
