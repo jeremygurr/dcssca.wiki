@@ -54,6 +54,14 @@ Destroying an altar will bring that god's wrath down upon you, but in exchange, 
 
 Upon killing a ghost, it drops some of the items it was carrying when it died, randomly chosen. Ghosts would be more difficult to kill. I think this would pose an interesting challenge for those brave enough to go ghost hunting. Ghosts would appear much more rarely, most commonly around "haunted" areas, such as special vaults or the tomb and crypt. But it would be more common to come across grave stones which can be destroyed to summon a ghost. 
 
+## Wand improvements
+
+Remove max cap on all wands. Recharging of wands will work based on how many charges it has. Picking up a new wand of the same type as a wand in your inventory just adds charges to existing wands, saving inventory space. 
+
+## Deck improvements
+
+Picking up another deck of the same type just adds cards to an existing deck if you already have one. 
+
 ## Eliminate door dancing
 
 If a monster is adjacent to a door, the player can't close it. Problem solved. No more opening and closing doors until the player heals.
