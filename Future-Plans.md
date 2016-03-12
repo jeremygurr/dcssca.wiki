@@ -18,8 +18,8 @@ Some ideas for it:
     amp + cure potion: cures all negative mutations
     amp + acquirement: get 3 items instead of 1
     amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
-    amp + amp: amplify the next 3 items used or amp 1 item 9 times instead of 3.
-    amp + haste: permanent speed up of character?
+    amp + amp: amp level 9 instead of 3. Can be stacked indefinitely. 
+    amp + haste: permanent speed boost
 
 ## Scroll of Inversion
 
@@ -58,6 +58,11 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     swap places with a smite-targetted creature. Basically a weaker form of the blink scroll, but has some 
     interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
     by summons (which blink can't). 
+
+- Scroll of Infinity
+    choose one of your temporary statuses to be made permanent (mutations, briliance, MR+, Stealth+, rF+, 
+    Fast, etc). Amplified version allows you to select 3. Inverted version allows you to choose a permanent
+    status to be made temporary. Xom loves it when you use inversion on an unidentified scroll ... :)
 
 - Scroll of Karma
     applies an enchantment to all creatures in LOS, including the player. While this enchantment is in effect, 
@@ -154,6 +159,10 @@ Is there really a point in having a stone of tremors instead of just a wand or s
 I never liked the fact that no matter how big or small you were, you always transmuted into exactly the same creature with a given spell. It seems more logical that an ogre that transformed into a spider, would be a larger and stronger spider, than a spriggan that transformed into the same spider. Not only that, but the whole mechanic of equipped items vanishing on transformation seems a little silly. If you are 50% stronger than the average humanoid with poison resistance, then when you transform into a dragon, it should be 50% stronger than the average dragon, and have proportionally increased poison resistance (meaning it would stack with poison resistance it may have already had). Yes this is obviously a big buff, and to keep things balanced, we would need to weaken transmutation in other ways, such as increasing the cost, decreasing the duration, etc. I've tried playing transmuters many times and just never could have that much fun with it. I think there is a lot of unlocked potential here.
 
 Also, I'd like them to function the way that summons do, where they drain mana over their use, lasting as long as your mana does, scaling with your spell power. 
+
+## Xom changes
+
+Change him to have piety like other gods. Piety starts half filled. No selectable abilities, just like normal, but there are higher chances the random things he does will benefit you at higher piety (like normal). Gaining piety is based on doing actions that are interesting (exploring new territory, taking on powerful monsters, getting unintentionally banished). Scumming type activities will reduce piety quickly. Playing it safe too much will also end up with lower piety levels, which will cause Xom to make things more interesting for you. He's nice like that. 
 
 *************************************
 # Version 3
