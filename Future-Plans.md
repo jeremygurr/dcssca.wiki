@@ -49,33 +49,39 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
 ## Other new scrolls and potions
 
 - Scroll of Briars
+
     choose a smite targeted empty square, and a wall of briars will be formed in a line, perpendicular to the
     line between you and the targeted square, extending until they touch walls. The briars can be destroyed
     by monsters, but it will take a few turns. Ranged attackers can still shoot through them, just like with
     normal bushes.
 
 - Scroll of Displacement
+
     swap places with a smite-targetted creature. Basically a weaker form of the blink scroll, but has some 
     interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
     by summons (which blink can't). 
 
 - Scroll of Infinity
+
     choose one of your temporary statuses to be made permanent (mutations, briliance, MR+, Stealth+, rF+, 
     Fast, etc). Amplified version allows you to select 3. Inverted version allows you to choose a permanent
     status to be made temporary. Xom loves it when you use inversion on an unidentified scroll ... :)
 
 - Scroll of Karma
+
     applies an enchantment to all creatures in LOS, including the player. While this enchantment is in effect, 
     anything a creature does to another, will be reflected back on it. If a player heals a creature, the player
     also gets healed. If a monster shoots a needle of sleeping at the player, a needle of sleeping also has a
     chance of hitting the monster (although they can dodge it, just like the player). 
 
 - Scroll of Replication
+
     target an item in inventory or a creature, and they will be duplicated. Of course, reading a scroll of 
     amplification before reading this scroll will cause 3 more of the target to be created instead of 1. The
     player can also target themselves, creating a friendly version that will fight alongside the player. 
 
 - Scroll of Returning
+
     your current position is remembered, and a one time ability added that will instantly transport you back
     to that position, no matter where you are. 
 
