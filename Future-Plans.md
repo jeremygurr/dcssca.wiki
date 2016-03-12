@@ -59,7 +59,7 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
 
     swap places with a smite-targetted creature. Basically a weaker form of the blink scroll, but has some 
     interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
-    by summons (which blink can't). 
+    by summons (which blink can't). More common than blink scroll.
 
 - Scroll of Infinity
 
@@ -91,10 +91,17 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
 
 - Potion of Darkness
 
+    lowers visibility to 3 squares in each direction. Amplified version lowers it to 1. Only affects player. 
+    Inverted version gives temporary see invisibility. 
+
 - Potion of Patience
+
+    Slows players movement and attack speed slightly, increases accuracy of all attacks significantly.
 
 - Potion of Poison Vulnerability
 
+    replaces old potion of poison. Inverted form gives temporary poison resistance. Amplified inverted form
+    gives temporary poison immunity. 
 
 ## Improved acquirement
 
