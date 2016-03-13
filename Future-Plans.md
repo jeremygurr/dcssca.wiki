@@ -89,6 +89,11 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     your current position is remembered, and a one time ability added that will instantly transport you back
     to that position, no matter where you are. 
 
+- Potion of Burning
+    
+    reduces your magic to 0, causing twice that much damage to your hp. The inverted version will also reduce
+    magic to 0, but will heal twice that much damage. 
+
 - Potion of Darkness
 
     lowers visibility to 3 squares in each direction. Amplified version lowers it to 1. Only affects player. 
