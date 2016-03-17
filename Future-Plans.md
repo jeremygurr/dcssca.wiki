@@ -134,9 +134,9 @@ Picking up another deck of the same type just adds cards to an existing deck if 
 
 If a monster is adjacent to a door, the player can't close it. Problem solved. No more opening and closing doors until the player heals.
 
-## Eliminate stair dancing
+## Eliminate monster stair travel
 
-Hmm... a bit more extreme, but might be fun to try. What if monsters could freely follow you up and down the stairs, as long as they saw you go up them first? No more escaping to the stairs. This would change gameplay considerably for most of us. Good or bad? I have no idea yet.
+After a lot of discussion around this topic, removing the ability for monsters to travel using stairs seems like a good thing overall. The main benefit is that no longer can the player use stairs to break up mobs into easily destroyable pieces. You are forced to deal with the mob all at once. This makes the game easier in some ways, since getting up stairs alive is now a nearly guaranteed escape. But it also makes the game harder in other ways, since you can't break up mobs by dragging some up the stairs.
 
 ## Haste potion, wand of hasting
 
