@@ -48,6 +48,8 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
 
 ## Other new scrolls and potions
 
+To support my philosophy of keeping the identification game interesting through late game, a few more late game tier scrolls and potions are needed. Most of these are very rare, so they won't tend to clutter up your inventory.
+
 - Scroll of Briars
 
     choose a smite targeted empty square, and a wall of briars will be formed in a line, perpendicular to the
@@ -79,7 +81,7 @@ kind of like the amp scroll, but reversing the effects of the next item used. Mo
     target an item in inventory or a creature, and they will be duplicated. Of course, reading a scroll of 
     amplification before reading this scroll will cause 3 more of the target to be created instead of 1. The
     player can also target themselves, creating a friendly version that will fight alongside the player. 
-    Inverted form of this will collapse all duplicates of item down to one (handy for monsters that clone
+    Inverted form of this will collapse all duplicates of the item down to one (handy for monsters that clone
     themselves, but will also apply to a pack of wolves, that can be converted into a single wolf). 
     Replication scrolls can't replicate Replication Scrolls or Amplification Scrolls, otherwise with 3 of
     each you'd have an unlimited supply.
@@ -175,7 +177,7 @@ Possibly add more depth to the abyss (is it infinite anyway?), with harder chall
 
 There may be an important reason for rods that I'm not getting, but at least from my limited experience with them, they seem to be just like wands, basically giving the player the ability to cast spells without spell skills or magic required, except that, unlike wands, they charge back up. 
 
-Why not just have all wands have a charging rate, which is usually 0 (meaning they don't charge up on their own at all), but in some rare cases you find a wand that has a charge rate of +1 or even +2 (maybe one out of 20 or even 50 chance). A recharge scroll used on a self-charging wand would increase it's charging rate, instead of actually recharging it. 
+Why not just have all wands have a charging rate, which is usually 0 (meaning they don't charge up on their own at all), but in some rare cases you find a wand that has a charge rate of +1 or even +2 (maybe one out of 20 or even 50 chance)? A recharge scroll used on a self-charging wand would increase it's charging rate, instead of actually recharging it. 
 
 But on normal wands the recharge scroll behaves normally. Of course, they should charge up as a player gets experience, so players aren't encouraged to just sit around between battles until they charge up. You would find self-charging wands much more often among the more common wands, like the flame, etc, but only in extremely rare cases (god gifts, troves, boss drops) would you find a self charging wand of teleportation or hasting, and then probably only one in 10 games. Some wands maybe would never appear as a self charging wand, such as wands of healing. 
 
