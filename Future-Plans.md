@@ -138,6 +138,8 @@ If a monster is adjacent to a door, the player can't close it. Problem solved. N
 
 After a lot of discussion around this topic, removing the ability for monsters to travel using stairs seems like a good thing overall. The main benefit is that no longer can the player use stairs to break up mobs into easily destroyable pieces. You are forced to deal with the mob all at once. This makes the game easier in some ways, since getting up stairs alive is now a nearly guaranteed escape. But it also makes the game harder in other ways, since you can't break up mobs by dragging some up the stairs.
 
+However, it won't be entirely free. Each time a player travels to a different floor, a new monster is spawned somewhere on that floor. And there's always a chance it could be an out of depth monster or mob of monsters. So the escape route becomes less and less guaranteed the more it is used. 
+
 ## Haste potion, wand of hasting
 
 Feels like a debuff here would be nice, and add a little more flavor. These effectively replace the hasting spell, but I'd rather distinguish them more. Haste potion will improve all movement speeds, but will reduce accuracy and spell potency a little. It's inverted form slows you down a bit, but in exchange you have higher accuracy and spell potency. 
