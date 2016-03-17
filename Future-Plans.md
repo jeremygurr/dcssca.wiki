@@ -4,6 +4,10 @@ To discuss these ideas, go here: [[Discuss Future Plans]].
 # Version 2
 *************************************
 
+## Remove eating
+
+There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to as full as possible). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
+
 ## Scroll of Amplification
 
 This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
@@ -286,4 +290,3 @@ Teleportation traps are useful and interesting, as well as shaft traps. So they 
 ## Add stamina
 
 This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
-
