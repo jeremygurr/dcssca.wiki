@@ -8,6 +8,13 @@ To discuss these ideas, go here: [[Discuss Future Plans]].
 
 There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to as full as possible). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
 
+## Double sided branches
+
+* if it is a rune branch, the rune is in the middle floor of that branch.
+* there is an entrance / exit at the bottom of the branch in addition to the one at the top. Always two ways in
+  and out of a branch.
+* bottom half of the branch is an optional challenge area for those who are having too easy of a time. 
+
 ## Scroll of Amplification
 
 This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
