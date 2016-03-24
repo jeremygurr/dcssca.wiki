@@ -1,6 +1,6 @@
 Question, concerns, other great ideas?
 
-Here are some concerns from Sandman25 (everything IMHO of course).  
+Here are some concerns from Sandman25 for Version 2 (everything IMHO of course).  
 Automatic eating of permafood can lead to starving, crawl does not generate enough permafood to be always at engorged, for example.  
 Double sided branches can result in easier game. For example, if I don't have MR to enter Vaults/Elf, I can continue exploring Snake Pit trying to find MR or just get higher XL.  
 Even a single scroll of Amplification seems OP. See permanent boost to speed or curing all negative mutations.  
