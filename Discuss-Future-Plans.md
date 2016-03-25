@@ -4,10 +4,10 @@ Here are some concerns from Sandman25 for Version 2 (everything IMHO of course).
 
 Automatic eating of permafood can lead to starving, crawl does not generate enough permafood to be always at engorged, for example.  
 
-    Automatic eating would be based on a targetted satiation level that the player controls, defaulting to 
-    just above hungry. Only vampires would ever need to change the auto-eating level, and maybe trolls might
-    set it higher before going into a foodless region. But as long as a player doesn't keep it set to engorged, 
-    they shouldn't ever starve. Am I missing anything here?
+> Automatic eating would be based on a targetted satiation level that the player controls, defaulting to 
+just above hungry. Only vampires would ever need to change the auto-eating level, and maybe trolls might
+set it higher before going into a foodless region. But as long as a player doesn't keep it set to engorged, 
+they shouldn't ever starve. Am I missing anything here?
 
 Double sided branches can result in easier game. For example, if I don't have MR to enter Vaults/Elf, I can continue exploring Snake Pit trying to find MR or just get higher XL.  
 
