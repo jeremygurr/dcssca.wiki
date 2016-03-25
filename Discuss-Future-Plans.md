@@ -28,11 +28,19 @@ Whether permanent speed boost is there or not is easily adjusted. I'm not sure w
 all negative mutations is though, since you can easily find enough cure mutations potions to do the same 
 thing now in the probably less time than it would take to find a single amp scroll. 
 
-> Scrolls of Infinity and Replication are OP, Pakellas (or probably some other god, I am not sure now) used to clone an item once per game but it was removed because being OP).  
+> Scrolls of Infinity and Replication are OP, Pakellas (or probably some other god, I am not sure now) used to clone an item once per game but it was removed because being OP). 
+
+Scrolls of infinity can be limited to less OP features, like they wouldn't work for speed boosts for example. A permanent boost in intelligence or MR wouldn't be game breaking I don't think. 
+
+Replication scrolls can be similarly limited, like they couldn't replicate wands of heal wounds, if that was a big issue. I expect a fair bit of tweaking will be needed for most of these features to keep from breaking the game. 
 
 > Scroll of Returning should time out similarly to Passage of Golubria.  
 
+Scroll of returning is basically a more powerful blink scroll. It's another get out of jail free card, but a little more powerful than others, but also more rare. I think there is a need for more late game super-power scrolls, as rewards for extra hard branches or objective completion. But since it's much less common than blink scrolls, I don't see it as that big of a problem. 
+
 > Acquirement should not give that many options.  
+
+I'm open to adjusting the quantity as needed.
 
 > I like everything else, sounds fun.
 
