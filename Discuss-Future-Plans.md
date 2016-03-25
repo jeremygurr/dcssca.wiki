@@ -18,7 +18,7 @@ parts in the top 4 floors, never requiring the player to go beyond that (thus sh
 players who think it should be shorter). But for those who want an extra challenge, they can pass to the
 bottom half of the branch where is it much more difficult. Is this really any different than going to many
 different zigs, to gather more items or XP? I think it's basically the same idea, but available to players
-earlier than zigs, and is a lot more interesting than just hitting on zig after another. I think Orc should
+earlier than zigs, and is a lot more interesting than just hitting one zig after another. I think Orc should
 go to 3 levels, with the 2nd level still being what the bottom floor is now. The 3rd floor is just a
 challenge level, and it doesn't need to have any special reward associated. Totally optional.
 
