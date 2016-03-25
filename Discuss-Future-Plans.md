@@ -22,8 +22,7 @@ earlier than zigs, and is a lot more interesting than just hitting one zig after
 go to 3 levels, with the 2nd level still being what the bottom floor is now. The 3rd floor is just a
 challenge level, and it doesn't need to have any special reward associated. Totally optional.
 
-> Even a single scroll of Amplification seems OP. See permanent boost to speed or curing all negative mutations.  
-Scroll of Inversion requires spoilers to be used (scroll of Amplification suffers from this problem too but not as much).  
+> Even a single scroll of Amplification seems OP. See permanent boost to speed or curing all negative mutations. Scroll of Inversion requires spoilers to be used (scroll of Amplification suffers from this problem too but not as much).  
 
 Whether permanent speed boost is there or not is easily adjusted. I'm not sure what the problem with curing
 all negative mutations is though, since you can easily find enough cure mutations potions to do the same 
