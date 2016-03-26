@@ -16,6 +16,8 @@ There will still be a food clock, but it will be automatically managed. The play
 * there is an entrance / exit at the bottom of the branch in addition to the one at the top. Always two ways in
   and out of a branch.
 * bottom half of the branch is an optional challenge area for those who are having too easy of a time. 
+* branches may be the same length (which would significantly shorten the game, since you are only required 
+  to travel half the distance to get the rune) or extended a little. We'll experiment and find what's most fun.
 
 ## Scroll of Amplification
 
