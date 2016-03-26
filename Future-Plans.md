@@ -6,6 +6,21 @@ To discuss these ideas, go here: [[Discuss Future Plans]].
 
 Some of these changes will make the game much easier for the player, but that is intended to be solved by making the game harder in various ways.
 
+## Each rune picked up makes the game harder
+
+Each rune has a specific curse associated with it which makes the game more challenging. Ascending with the orb with 8 runes is dramatically more difficult than ascending with 3, because of the additional 5 game altering curses. A 15 rune ascension would be nearly impossible on hard mode. Should be like a once a year event that someone actually pulls off a 15 rune ascension under this change in hard mode. Even in easy mode, a 15 rune ascension should be impossible except for the most elite of players. 
+
+This increase of difficulty is necessary to compensate for some of these other changes which make the game easier, especially the removal of level caps.
+
+Curse ideas:
+
+
+## No more level 27 caps
+
+Level max is 99 instead of 27, which will be impossible to ever attain. But you might, in some extended game cases get a few levels past 27. I suspect that the reasons for the level 27 cap can be fixed in a better way. This change will allow me to test this theory. I think part of it is to discourage long term grinding to get higher levels or points. If other changes mentioned in this doc are made (especially removing experience from kills), and points are based on how many runes you have on not on kills or XL, and especially if you are rewarded for completing it more quickly (which I think is the way crawl is already), there will be little reward for grinding.  
+
+This level 99 cap would apply to XL and skill levels. It is not expected that people would get past 30 in most cases, but no longer do you lose all value in progression. A great deal of the fun in these games comes from improving your character through extending their attributes in meaningful ways, and the level 27 cap just cuts out that fun in late game. 
+
 ## Remove eating and chopping
 
 There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to as full as possible). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
