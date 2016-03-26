@@ -16,21 +16,21 @@ This increase of difficulty is necessary to compensate for some of these other c
 
 * serpentine: stairs randomly teleport nearer monsters ~every 50 turns
 * decaying: player rots at a steady rate. 
-*barnacled: player movement is slowed down by 1 aut
-*gossamer: 
-*abyssal:
-*silver:
-*slimy:
-*dark:
-*glowing:
-*fiery:
-*magical:
-*demonic:
-*golden:
-*iron:
-*icy:
-*obsidian:
-*bone:
+* barnacled: player movement is slowed down by 1 aut
+* gossamer: traps more common and more deadly
+* abyssal: monster spawning increased to be like abyss
+* silver: ascending stairs sometimes moves player to a cluster of monsters on same floor instead
+* slimy: player randomly mutates, good or bad 50/50
+* dark: player vision is reduced to 3, but can still sense the position of monsters in normal LOS, just can't id them until they are closer. 
+* glowing: contamination doesn't auto decay. Can be cured by drinking any potion. 
+* fiery: monster damage increased by 25%
+* magical: power of monster spells increased
+* demonic: when a hit does a lot of damage to a monster, there is a chance that a demon will spawn. 
+* golden: gold in los has a chance to distract player, causing their attack to miss, or their spell to fail. Higher chance of gold being dropped by monsters. 
+* iron: walls are all indestructable, but paths to stairs are always guaranteed. 
+* icy: ice walls or tunnels randomly appear. Can be melted with heat. Never close to player. 
+* obsidian: walls and trees adjacent to the player occasionally come to life and attack the player, but don't move. When the player moves away from a living wall, it eventually fades back into a normal wall. 
+* bone: when a monster dies, there is a 1/3 chance it comes back as a zombie or demon
 
 ## No more level 27 caps
 
