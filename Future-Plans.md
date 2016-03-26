@@ -1,4 +1,4 @@
-To discuss these ideas, go here: [[Discuss Future Plans]].
+* To discuss these ideas, go here: [[Discuss Future Plans]].
 
 *************************************
 # Version 2
@@ -14,8 +14,8 @@ This increase of difficulty is necessary to compensate for some of these other c
 
 ### Rune curse ideas:
 
-*serpentine: stairs randomly teleport nearer monsters ~every 50 turns
-*decaying: player rots at a steady rate. 
+* serpentine: stairs randomly teleport nearer monsters ~every 50 turns
+* decaying: player rots at a steady rate. 
 *barnacled: player movement is slowed down by 1 aut
 *gossamer: 
 *abyssal:
