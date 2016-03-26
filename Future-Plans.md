@@ -4,6 +4,8 @@ To discuss these ideas, go here: [[Discuss Future Plans]].
 # Version 2
 *************************************
 
+Some of these changes will make the game much easier for the player, but that is intended to be solved by making the game harder in various ways.
+
 ## Remove eating and chopping
 
 There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to as full as possible). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
