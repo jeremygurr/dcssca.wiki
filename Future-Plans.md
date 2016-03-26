@@ -12,8 +12,25 @@ Each rune has a specific curse associated with it which makes the game more chal
 
 This increase of difficulty is necessary to compensate for some of these other changes which make the game easier, especially the removal of level caps.
 
-Curse ideas:
+### Rune curse ideas:
 
+serpentine: stairs randomly teleport nearer monsters ~every 50 turns
+decaying: player rots at a steady rate. 
+barnacled: player movement is slowed down by 1 aut
+gossamer: 
+abyssal:
+silver:
+slimy:
+dark:
+glowing:
+fiery:
+magical:
+demonic:
+golden:
+iron:
+icy:
+obsidian:
+bone:
 
 ## No more level 27 caps
 
