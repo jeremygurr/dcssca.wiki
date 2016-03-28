@@ -15,6 +15,8 @@ So the "walking" speed of all species would be the same, and it would be set to 
 
 Sneaking is another speed that can be set. It lowers the players movement speed but increases stealth. 
 
+Stamina would replace food costs in some areas. For example, spellcasting will require stamina based on spellcasting skill and level of spell, and intelligence (just like for the hunger cost before). Trying to cast a high level spell when a player is not that high level yet will burn through a lot more stamina, even though the magic cost will be the same. Lower level spells for a higher level, higher intelligence character would cost no stamina at all, but still have the same magic cost. 
+
 ## Remove some stairs on orb run
 
 For normal mode, one up stairs will be taken away once orb is picked up. For hard mode, two upstairs will be removed. One way upstairs are left in place, still providing more than one way up.
