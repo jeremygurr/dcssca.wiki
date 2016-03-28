@@ -11,6 +11,10 @@ Some of these changes will make the game much easier for the player, but that is
 
 This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
 
+## Orb run a little too easy...
+
+For normal mode, one up stairs will be taken away once orb is picked up. For hard mode, two upstairs will be removed. One way upstairs are left in place, still providing more than one way up.
+
 ## More intuitive auto-pickup mechanism
 
 The current auto-pickup menu and options in the rc file are both not powerful enough to avoid some awkwardness and inconvenience, and also somewhat hard to understand and use for new players. The problem is that what I want to autopickup varies based on my character combo and the stage of the game I'm in at the time. So I pull up the autopickup menu a few times to set things up. That part isn't too bad, but what if I want to pick up any long swords, but leave behind other weapons? What if I'm okay with picking up cursed weapons, or what if I'm not? There is no way to set that now, so I have to either pick up all weapons, or manually move over to any weapons and pick them up, which causes me to often miss items of value in some cases. Or what if you only want to pick up artifact armour, ignoring the rest?
