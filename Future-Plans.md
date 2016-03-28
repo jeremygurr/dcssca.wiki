@@ -4,8 +4,20 @@
 # Version 2
 *************************************
 
-Some of these changes will make the game much easier for the player, but that is intended to be solved by making the game harder in various ways.
+Some of these changes will make the game much easier for the player, but that is intended to be solved by making the game harder by implementing some of the other ideas presented here. 
 
+
+## Add stamina
+
+This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
+
+## More intuitive auto-pickup mechanism
+
+The current auto-pickup menu and options in the rc file are both not powerful enough to avoid some awkwardness and inconvenience, and also somewhat hard to understand and use for new players. The problem is that what I want to autopickup varies based on my character combo and the stage of the game I'm in at the time. So I pull up the autopickup menu a few times to set things up. That part isn't too bad, but what if I want to pick up any long swords, but leave behind other weapons? What if I'm okay with picking up cursed weapons, or what if I'm not? There is no way to set that now, so I have to either pick up all weapons, or manually move over to any weapons and pick them up, which causes me to often miss items of value in some cases. Or what if you only want to pick up artifact armour, ignoring the rest?
+
+Maybe instead of the configuration menu, the game can just intelligently respond to what the player does. At the beginning, the autopickup system picks everything up. The player decides that he doesn't have any use for maces, so he drops the common mace that he has. That is automatically removed from the auto-pickup list. But branded and unique maces will still be picked up. If he then drops a mace of flaming, all maces of flaming are no longer on the auto-pickup list, but artifacts will still be picked up. Since all artifacts are unique, dropping an artifact will only take that exact one off of the list, other artifacts will still be picked up. Now if you drop an unidentified rare mace, that means you don't want any maces, so none will be picked up in the future. Then if you go to manually pick up a mace again, that will change your auto-pickup options too.
+
+This would probably just be an option: adaptive-autopickup = true  or something like that.
 ## Each rune picked up makes the game harder
 
 Each rune has a specific curse associated with it which makes the game more challenging. Ascending with the orb with 8 runes is dramatically more difficult than ascending with 3, because of the additional 5 game altering curses. A 15 rune ascension would be nearly impossible on hard mode. Should be like a once a year event that someone actually pulls off a 15 rune ascension under this change in hard mode. Even in easy mode, a 15 rune ascension should be impossible except for the most elite of players. 
@@ -62,11 +74,12 @@ Some ideas for it:
     amp + recharge scroll: recharge all items in your inventory, or set one item to self-charge, or increase charging rate of a self-charging wand (replacements for rods in this version).
     amp + cure mutation potion: cures all mutations, or cures only bad ones
     amp + beneficial mutation: 3 good mutations
-    amp + cure potion: cures all negative mutations
+    amp + cure potion: provides temporary poison immunity and clarity?
     amp + acquirement: get 3 items instead of 1
     amp + identify: identify items that would normally be much harder to identify, or identify whole inventory
     amp + amp: amp level 9 instead of 3. Can be stacked indefinitely. 
-    amp + haste: permanent speed boost
+    amp + haste: longer speed boost (triple duration)
+    amp + branding: will take a branded item and make it into an artifact with random properties, but the same brand
 
 ## Scroll of Inversion
 
@@ -323,7 +336,3 @@ Notice how at any position along the scale, incrementing the factors by one or t
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
 Teleportation traps are useful and interesting, as well as shaft traps. So they can stay as is. I'm not sure about the rest though...
-
-## Add stamina
-
-This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
