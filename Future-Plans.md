@@ -11,7 +11,7 @@ Some of these changes will make the game much easier for the player, but that is
 
 This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
 
-## Orb run a little too easy...
+## Remove some stairs on orb run
 
 For normal mode, one up stairs will be taken away once orb is picked up. For hard mode, two upstairs will be removed. One way upstairs are left in place, still providing more than one way up.
 
