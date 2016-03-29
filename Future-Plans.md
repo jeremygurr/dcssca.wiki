@@ -141,13 +141,17 @@ To support my philosophy of keeping the identification game interesting through 
 
     swap places with a smite-targetted creature. Basically a weaker form of the blink scroll, but has some 
     interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
-    by summons (which blink can't). More common than blink scroll.
+    by summons (which blink can't). More common than blink scroll. Amplified version allows the player to
+    swap with a wall, statue, or tree. Inverted form prevents both the target and player from moving or 
+    teleporting for a period of time. 
 
 - Scroll of Permanence
 
     choose one of your temporary statuses to be made permanent (mutations, briliance, MR+, Stealth+, rF+, 
     Fast, etc). Amplified version allows you to select 3. Inverted version allows you to choose a permanent
     status to be made temporary. Xom loves it when you use inversion on an unidentified scroll ... :)
+    Requires multiple amp scrolls (according to the item class rules explained above) to use it on a higher
+    level status (speed, health boost, for example). 
 
 - Scroll of Karma
 
@@ -169,17 +173,23 @@ To support my philosophy of keeping the identification game interesting through 
 - Scroll of Returning
 
     your current position is remembered, and a one time ability added that will instantly transport you back
-    to that position, no matter where you are. 
+    to that position, no matter where you are within the same branch. Of course if you are carrying the orb, 
+    this won't work. Very powerful and very rare. Amplified version of this allows you to return even if
+    you are in a different branch. Inverted form of this will teleport everything in LOS to the return point
+    instead of the player. 
 
 - Potion of Burning
     
     reduces your magic to 0, causing twice that much damage to your hp. The inverted version will also reduce
-    magic to 0, but will heal twice that much damage. 
+    magic to 0, but will heal twice that much. 
 
 - Potion of Darkness
 
     lowers visibility to 3 squares in each direction. Amplified version lowers it to 1. Only affects player. 
-    Inverted version gives temporary see invisibility. 
+    Player can still sense monsters within the normal LOS,
+    even though they can't identify them until their are within 3 spaces. Monsters can see and attack the
+    player as soon as they are within the standard 8 square LOS. This is very bad for the player. Inverted 
+    version gives temporary see invisibility. Amplified inverted form gives temporary x-ray vision. 
 
 - Potion of Patience
 
@@ -201,7 +211,7 @@ To support my philosophy of keeping the identification game interesting through 
 
 ## Improved acquirement
 
-After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
+After reading a scroll of acquirement, a list of 4 random items is presented, with a good chance that each will be valuable and useful (but not guaranteed) and the player chooses 1. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. Amplified version of this will provide a list of 12 items instead of 4. Player still only chooses 1. Inverted form of this presents one random item to the player, which they get 4 of. Amplified inverted form gives 12 copies of 1 random item. Xom loves this particular usage of inversion scrolls...
 
 ## Altar destruction
 
