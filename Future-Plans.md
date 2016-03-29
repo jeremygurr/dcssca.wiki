@@ -39,7 +39,7 @@ This increase of difficulty is necessary to compensate for some of these other c
 
 * serpentine: stairs randomly teleport nearer monsters ~every 50 turns
 * decaying: player rots at a steady rate. 
-* barnacled: player movement is slowed down by 1 aut
+* barnacled: player movement is slowed down by 0.2
 * gossamer: traps more common and more deadly
 * abyssal: monster spawning increased to be like abyss
 * silver: ascending stairs sometimes moves player to a cluster of monsters on same floor instead
