@@ -186,7 +186,8 @@ To support my philosophy of keeping the identification game interesting through 
     expires, the player may have a much bigger challenge on their hands than before. Generally considered a
     bad scroll, however, the inverted form of this freezes all
     creatures outside of the 5x5 bubble. The player only has to deal with whatever is inside of the bubble, 
-    then can rest / etc until the time runs out (which is pretty substantial, maybe 100 auts).
+    then can rest / etc until the time runs out (which is pretty substantial, maybe 100 auts). If the player
+    steps out of the bubble, it collapses. Amplified version creates a 3x3 bubble instead.
 
 - Potion of Burning
     
@@ -214,7 +215,10 @@ To support my philosophy of keeping the identification game interesting through 
 
     the player's health, magic, and stamina are averaged. If you start with 10% HP, 90% MP, 50% SP, you will
     end up with 50% HP, 50% MP, 50% SP. 10% HP, 10% MP, 10% SP will give you exactly the same after drinking
-    this potion, since they are already balanced. 
+    this potion, since they are already balanced. Amped version briefly holds all stats in their averaged
+    form, not allowing anything to change them, providing unlimited magic and invulnerability and stamina for 4 
+    turns. Inverted version reverses the balancing effect. If balance would normally take 70% HP to 60% HP, 
+    then it goes the other way instead (to 80% HP). Inverted example: HP%/MP%/SP% 20/20/60 -> 7/7/87.
 
 ## Improved acquirement
 
