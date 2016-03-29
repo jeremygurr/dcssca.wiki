@@ -1,4 +1,4 @@
-* To discuss these ideas, go here: [[Discuss Future Plans]].
+* To discuss these ideas, create an issue. Search closed issues to make sure your issue wasn't already discussed. If you have more to add to a closed issue, reopen it.
 
 *************************************
 # Version 2
