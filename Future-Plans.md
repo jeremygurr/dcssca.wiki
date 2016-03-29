@@ -77,6 +77,16 @@ There will still be a food clock, but it will be automatically managed. The play
 
 This is a rare scroll that, when read, amplifies the next item used (scroll, potion, or wand). For example, reading an amplification scroll and then drinking a brilliance potion will greatly enhance the effect, enabling a character to cast much more powerful spells, or to identify exceedingly rare and powerful artifacts. Or they could amplify a teleport scroll, enabling them to specify exactly where in the level they want to teleport to. Or they could amplify a scroll of acquirement, causing it to produce 3 items instead of one. Or you could amplify a remove curse scroll to eliminate all curses on any item in your inventory, even the ones that are very difficult to get rid of. You could even amplify another amplify scroll, multiplying the power even further (if you happen to be lucky enough to find 2 in a game). Double amplifying a teleport scroll could allow you to teleport to any branch, although you will be randomly placed in that branch. 
 
+Thinking about this further, it will work better to actually make them less rare, but work a little differently. All scrolls and potions will be grouped into the following categories:
+
+- mundane: potion of curing, scroll of teleportation, scroll of displacement, potion of ambrosia
+- cool: scroll of inversion, blink scroll, potion of heal wounds
+- awesome: scroll of acquirement, amp scroll, scroll of returning
+
+it would require 1 amp scroll to work on a mundane item. It would require 2 to work on a cool item, and 4 to work on an awesome item. The categories do not necessarily correspond with rarity. 
+
+I'm open to better names :)
+
 Of course it is so rare that you may only see a few of them in a game. Probably about as common as a scroll of acquirement. 
 
 Some ideas for it:
