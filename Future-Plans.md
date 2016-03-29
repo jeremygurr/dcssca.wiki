@@ -190,6 +190,15 @@ To support my philosophy of keeping the identification game interesting through 
     replaces old potion of poison. Inverted form gives temporary poison resistance. Amplified inverted form
     gives temporary poison immunity. 
 
+- Scroll of Time
+
+    time stops for all creatures 2 spaces or closer to the player, including the player. Creatures outside of
+    this 5x5 area may approach the player, but will also freeze when entering the time bubble. When the bubble
+    expires, the player may have a much bigger challenge on their hands than before. Generally considered a
+    bad scroll, however, the inverted form of this freezes all
+    creatures outside of the 5x5 bubble. The player only has to deal with whatever is inside of the bubble, 
+    then can rest / etc until the time runs out (which is pretty substantial, maybe 100 auts).
+
 ## Improved acquirement
 
 After reading a scroll of acquirement, a list of 10 random items is presented, and the player chooses 1 (unless preceded by an amp scroll, in which case they choose 3). At least 5 of them are selected from the "really good stuff" category. Some of the items could be multiples, e.g. 4 cure mutation potions, 6 remove curse scrolls, a pile of 800 gold. 
@@ -201,10 +210,6 @@ Destroying an altar will bring that god's wrath down upon you, but in exchange, 
 ## Ghost drops
 
 Upon killing a ghost, it drops some of the items it was carrying when it died, randomly chosen. Ghosts would be more difficult to kill. I think this would pose an interesting challenge for those brave enough to go ghost hunting. Ghosts would appear much more rarely, most commonly around "haunted" areas, such as special vaults or the tomb and crypt. But it would be more common to come across grave stones which can be destroyed to summon a ghost. 
-
-## Wand improvements
-
-Remove max cap on all wands. Recharging of wands will work based on how many charges it has. Picking up a new wand of the same type as a wand in your inventory just adds charges to existing wands, saving inventory space. 
 
 ## Deck improvements
 
