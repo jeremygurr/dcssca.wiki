@@ -19,7 +19,7 @@ Stamina would replace food costs in some areas. For example, spellcasting will r
 
 ## Remove some stairs on orb run
 
-For normal mode, one up stairs will be taken away once orb is picked up. For hard mode, two upstairs will be removed. One way upstairs are left in place, still providing more than one way up.
+For normal mode, one "up" stairs will be taken away once orb is picked up. For hard mode, two up stairs will be removed. One way upstairs are left in place, still providing more than one way up.
 
 ## More intuitive auto-pickup mechanism
 
@@ -28,6 +28,7 @@ The current auto-pickup menu and options in the rc file are both not powerful en
 Maybe instead of the configuration menu, the game can just intelligently respond to what the player does. At the beginning, the autopickup system picks everything up. The player decides that he doesn't have any use for maces, so he drops the common mace that he has. That is automatically removed from the auto-pickup list. But branded and unique maces will still be picked up. If he then drops a mace of flaming, all maces of flaming are no longer on the auto-pickup list, but artifacts will still be picked up. Since all artifacts are unique, dropping an artifact will only take that exact one off of the list, other artifacts will still be picked up. Now if you drop an unidentified rare mace, that means you don't want any maces, so none will be picked up in the future. Then if you go to manually pick up a mace again, that will change your auto-pickup options too.
 
 This would probably just be an option: adaptive-autopickup = true  or something like that.
+
 ## Each rune picked up makes the game harder
 
 Each rune has a specific curse associated with it which makes the game more challenging. Ascending with the orb with 8 runes is dramatically more difficult than ascending with 3, because of the additional 5 game altering curses. A 15 rune ascension would be nearly impossible on hard mode. Should be like a once a year event that someone actually pulls off a 15 rune ascension under this change in hard mode. Even in easy mode, a 15 rune ascension should be impossible except for the most elite of players. 
@@ -178,6 +179,15 @@ To support my philosophy of keeping the identification game interesting through 
     you are in a different branch. Inverted form of this will teleport everything in LOS to the return point
     instead of the player. 
 
+- Scroll of Time
+
+    time stops for all creatures 2 spaces or closer to the player, including the player. Creatures outside of
+    this 5x5 area may approach the player, but will also freeze when entering the time bubble. When the bubble
+    expires, the player may have a much bigger challenge on their hands than before. Generally considered a
+    bad scroll, however, the inverted form of this freezes all
+    creatures outside of the 5x5 bubble. The player only has to deal with whatever is inside of the bubble, 
+    then can rest / etc until the time runs out (which is pretty substantial, maybe 100 auts).
+
 - Potion of Burning
     
     reduces your magic to 0, causing twice that much damage to your hp. The inverted version will also reduce
@@ -200,14 +210,11 @@ To support my philosophy of keeping the identification game interesting through 
     replaces old potion of poison. Inverted form gives temporary poison resistance. Amplified inverted form
     gives temporary poison immunity. 
 
-- Scroll of Time
+- Potion of Balance
 
-    time stops for all creatures 2 spaces or closer to the player, including the player. Creatures outside of
-    this 5x5 area may approach the player, but will also freeze when entering the time bubble. When the bubble
-    expires, the player may have a much bigger challenge on their hands than before. Generally considered a
-    bad scroll, however, the inverted form of this freezes all
-    creatures outside of the 5x5 bubble. The player only has to deal with whatever is inside of the bubble, 
-    then can rest / etc until the time runs out (which is pretty substantial, maybe 100 auts).
+    the player's health, magic, and stamina are averaged. If you start with 10% HP, 90% MP, 50% SP, you will
+    end up with 50% HP, 50% MP, 50% SP. 10% HP, 10% MP, 10% SP will give you exactly the same after drinking
+    this potion, since they are already balanced. 
 
 ## Improved acquirement
 
