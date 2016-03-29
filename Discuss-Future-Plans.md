@@ -1,3 +1,5 @@
+Okay this format isn't working too well. I should set up a full featured forum, but for now, let's create issues for any significant concerns that are had about the ideas proposed in the future plans page.
+
 # Question, concerns, other great ideas?
 
 > Automatic eating would be based on a targetted satiation level that the player controls, defaulting to 
