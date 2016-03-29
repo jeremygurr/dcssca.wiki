@@ -62,7 +62,7 @@ This level 99 cap would apply to XL and skill levels. It is not expected that pe
 
 ## Remove eating and chopping
 
-There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to as full as possible). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
+There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to just above hungry). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
 
 ## Double sided branches
 
@@ -133,7 +133,7 @@ To support my philosophy of keeping the identification game interesting through 
     interesting strategic side effects, since it can be used to get close to a summoner that is surrounded
     by summons (which blink can't). More common than blink scroll.
 
-- Scroll of Infinity
+- Scroll of Permanence
 
     choose one of your temporary statuses to be made permanent (mutations, briliance, MR+, Stealth+, rF+, 
     Fast, etc). Amplified version allows you to select 3. Inverted version allows you to choose a permanent
@@ -186,7 +186,7 @@ After reading a scroll of acquirement, a list of 10 random items is presented, a
 
 ## Altar destruction
 
-Destroying an altar will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those who hard mode is still too easy for... 
+Destroying an altar will bring that god's wrath down upon you, but in exchange, you gain an immediate boost of experience. For those of you that find hard mode too easy... 
 
 ## Ghost drops
 
@@ -203,12 +203,6 @@ Picking up another deck of the same type just adds cards to an existing deck if 
 ## Eliminate door dancing
 
 If a monster is adjacent to a door, the player can't close it. Problem solved. No more opening and closing doors until the player heals.
-
-## Eliminate monster stair travel
-
-After a lot of discussion around this topic, removing the ability for monsters to travel using stairs seems like a good thing overall. The main benefit is that no longer can the player use stairs to break up mobs into easily destroyable pieces. You are forced to deal with the mob all at once. This makes the game easier in some ways, since getting up stairs alive is now a nearly guaranteed escape. But it also makes the game harder in other ways, since you can't break up mobs by dragging some up the stairs.
-
-However, it won't be entirely free. Each time a player travels to a different floor, a new monster is spawned somewhere on that floor. And there's always a chance it could be an out of depth monster or mob of monsters. So the escape route becomes less and less guaranteed the more it is used. 
 
 ## Haste potion, wand of hasting
 
@@ -234,12 +228,6 @@ There will be two types of curses, light and heavy. Like before a cursed item ca
 A heavily cursed item **reverses** the enchantments. A +9 gold dragon armour of +rP +rF +rC becomes a -9 gold dragon armour of -rP -rF -rC! They are also more difficult to remove. Like the identify scroll discussed above, if it fails to remove the curse, the scroll is not lost. The remove curse power is based on the invocations ability of the user. It doesn't take any invocations ability to use a remove curse scroll to remove a light curse. But a heavy curse can vary, based on the source of the curse, and rarity of the item that was discovered with the curse. 
 
 Mummy curses become more interesting in this context. A player that doesn't have a good source of removing curses may wish to avoid them entirely. But often there is great treasure available to those who can withstand the mummy's curses. When a mummy dies, an uncursed **EQUIPMENT SLOT** of the player becomes cursed (with a light curse, unless it is a late game more powerful mummy). As soon as you equip something to that slot, it becomes cursed. So just dropping your items beforehand no longer has any benefit. But it would likely not happen with every mummy death, maybe 1/3 on average. 
-
-## Experimental features option page at game startup
-
-Ideally most of these features would be selectable when starting a game with this fork. You could turn off the ones you really don't like, and play with the ones you do. This is a bit of work, and I'd probably just implement the easier ones at first, but I'm especially going to try to get the more controversial ones in there. Theoretically, with all of the experimental features switched off, it should be nearly identical to playing a trunk game with the main DCSS code (since I merge that in regularly).
-
-I'm waiting to implement this until I find someone that likes to play this version, but really doesn't like one particular change. Then I might make that change into an option they can turn off. Otherwise it's not worth the effort. 
 
 ## Make abyss more of a challenge for late game players
 
@@ -303,7 +291,7 @@ for simplicity, say damage caused by a particular spell = Fire Magic power
     26 -> 406
     27 -> 512
 
-Every level up kicks up the damage 26%, with no diminishing return. Even late in the game, each level up is meaningful. At the same time, it should be quite difficult to max out more than a few skills over the course of an extended game. 
+Every level up kicks up the damage 26%, with no diminishing return. Even late in the game, each level up is meaningful.  
 
 Most attributes and skills I think would follow this 2^(x/3) pattern. Spell levels however, should translate into a steeper scale, maybe a 4^x kind.
 
