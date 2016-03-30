@@ -257,14 +257,6 @@ Brilliance potions will be more rare, but may be stacked to boost the effect fur
 
 3/4 of the unique items can still be identified by wearing them, although some will be cursed, and a more rare remove curse will be required (see below). But 1/4 of them can't be equipped at all until they are identified. They will tend to have an extra enchantment beyond what the other 3/4 have, and will never be cursed. 
 
-## Curse enhancement
-
-There will be two types of curses, light and heavy. Like before a cursed item can't be unequipped. Unlike before, the enchantments of a lightly cursed item are neutralized, until the item's curse is removed. So a +5 armour with poison resistance becomes a +0 armour without the resistance while it is cursed. It still has the base AC bonus and encumberance of the armour. A single remove curse scroll is usually sufficient to remove these curses.
-
-A heavily cursed item **reverses** the enchantments. A +9 gold dragon armour of +rP +rF +rC becomes a -9 gold dragon armour of -rP -rF -rC! They are also more difficult to remove. Like the identify scroll discussed above, if it fails to remove the curse, the scroll is not lost. The remove curse power is based on the invocations ability of the user. It doesn't take any invocations ability to use a remove curse scroll to remove a light curse. But a heavy curse can vary, based on the source of the curse, and rarity of the item that was discovered with the curse. 
-
-Mummy curses become more interesting in this context. A player that doesn't have a good source of removing curses may wish to avoid them entirely. But often there is great treasure available to those who can withstand the mummy's curses. When a mummy dies, an uncursed **EQUIPMENT SLOT** of the player becomes cursed (with a light curse, unless it is a late game more powerful mummy). As soon as you equip something to that slot, it becomes cursed. So just dropping your items beforehand no longer has any benefit. But it would likely not happen with every mummy death, maybe 1/3 on average. 
-
 ## Make abyss more of a challenge for late game players
 
 Possibly add more depth to the abyss (is it infinite anyway?), with harder challenges the deeper you go, so that being cast into the abyss late game is actually pretty scary still. 
