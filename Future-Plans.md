@@ -6,7 +6,6 @@
 
 Some of these changes will make the game much easier for the player, but that is intended to be solved by making the game harder by implementing some of the other ideas presented here. 
 
-
 ## Add stamina
 
 This is a huge change, but maybe when everything else is done this could be fun to play with. Stamina would be a new quantity like Health and Magic. Stamina of course would be the primary resource used by fighters, like magic is used for ... magic... users... ;P ...  But this opens up a bunch of new interesting buffs and maluses, spells, potions, etc. With this would be the option to "run", which burns through stamina quickly, but gives you slightly more movement speed. This would replace the existing "Exhausted" status with a more interesting drain of stamina when berserk, etc, are used. Running of course could be used on top of the "swiftness" spell for added speed. 
@@ -16,6 +15,47 @@ So the "walking" speed of all species would be the same, and it would be set to 
 Sneaking is another speed that can be set. It lowers the players movement speed but increases stealth. 
 
 Stamina would replace food costs in some areas. For example, spellcasting will require stamina based on spellcasting skill and level of spell, and intelligence (just like for the hunger cost before). Trying to cast a high level spell when a player is not that high level yet will burn through a lot more stamina, even though the magic cost will be the same. Lower level spells for a higher level, higher intelligence character would cost no stamina at all, but still have the same magic cost. 
+
+I think this helps with my mission to make things easier for new players. Even though we are adding complexity here, this enables us to remove much more complexity than is added: spell hunger mechanics, vampiric weapon function, regeneration costing more hunger, exhaustion from berserking and spitting poison. All of this collapses into a single simple system. 
+
+## Magic costs no longer are fixed for spells
+
+Spell magic costs will be changed to be geometric instead of linear
+
+    Level 1 spell: 10 
+    Level 2 spell: 16
+    Level 3 spell: 25
+    Level 4 spell: 40
+    ...
+    Level 8 spell: 254
+    Level 9 spell: 403
+
+Of course players would have 10 times more magic capacity in this new system, so 403 points here would be the same as 40 points in the old system. Then they would be adjusted according to spellcasting skill. 0 spellcasting skill would require the base cost of a spell. 
+
+Cost of a level 9 spell at 
+    0 spellcasting: 403
+    1 spellcasting: 376
+    2 spellcasting: 351
+    5 spellcasting: 285
+   10 spellcasting: 202
+   15 spellcasting: 143
+   20 spellcasting: 101
+   25 spellcasting: 71
+   30 spellcasting: 50
+
+This also allows us to more clearly vary costs for different kinds of spells. Currently transmutation spells cost 3 times as much to cast, because they last indefinitely, so after this change is made, the different spell costs will show up in the spell list menu. 
+
+## Regeneration comes from food
+
+Instead of specifically making regen enchancers burn through more food on a case by case basis, all regeneration that happens will do so in exchange for food. Different races can have different conversion rates. If health, magic, and stamina are full, no food is consumed. So naturally, anything that accelerates regeneration, also accelerates food consumption, without special casing or code having to be inserted into each place it happens. Spells will no longer cost hunger, higher level spells will just cost more magic, and the magic regen that follows will burn more food. 
+
+Since mummies can't eat, they can't regenerate with food like other species. Their regeneration comes from death energy that is present in a level (which is based on how many corpses there are when the mummy is resting). If there are no corpses on a level, the mummy stops regenerating, despite of spell of regeneration, items of regeneration, etc. Regeneration *always* has a price, even for a mummy. This makes a mummy very powerful when in a battle with many enemies that drop corpses. However, they are particularly weak when battling enemies that don't drop corpses. 
+
+## Remove eating and chopping
+
+There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to just above hungry). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
+
+Note: you will not be able to eat in the middle of a battle any more, so prepare accordingly. If you end up starving mid battle, you need to escape and try again, or you will likely not survive, as your regeneration will stop and you will start fainting. This situation should be easy to avoid though by setting your target satiation level high enough and having sufficient rest time between battles. 
 
 ## Remove some stairs on orb run
 
@@ -60,10 +100,6 @@ This increase of difficulty is necessary to compensate for some of these other c
 Level max is 99 instead of 27, which will be impossible to ever attain. But you might, in some extended game cases get a few levels past 27. I suspect that the reasons for the level 27 cap can be fixed in a better way. This change will allow me to test this theory. I think part of it is to discourage long term grinding to get higher levels or points. If other changes mentioned in this doc are made (especially removing experience from kills), and points are based on how many runes you have on not on kills or XL, and especially if you are rewarded for completing it more quickly (which I think is the way crawl is already), there will be no incentive for grinding.  
 
 This level 99 cap would apply to XL and skill levels. It is not expected that people would get past 30 in most cases, but no longer do you lose all value in progression. A great deal of the fun in these games comes from improving your character through extending their attributes in meaningful ways, and the level 27 cap just cuts out that fun in late game. 
-
-## Remove eating and chopping
-
-There will still be a food clock, but it will be automatically managed. The player will set a target satiation level (defaults to just above hungry). Each time a player rests, if the satiation level would drop below the target, the player automatically eats any edible corpses that haven't rotted yet (no more carrying around chunks), or permafood from their inventory if there aren't enough corpses. Vampires can still target various satiation levels depending on how alive they want to be. Both the 'e' command and the 'c' command will be gone. 
 
 ## Double sided branches
 
@@ -249,6 +285,7 @@ The wand will only affect movement speed. Attack speed will be normal.
 ## Expansion of identification mini game
 
 Identification becomes pointless after about halfway through the game, with identify scrolls nearly worthless. I think that can be changed in a fun way to carry through all the way to the end of a 15 rune run. Here's a crude outline of some ideas I've had:
+
 Identity scrolls don't always work. For the main beginning usages, they will always work. But occasionally there will be a powerful unique item, that requires more "identification power". Identification power is based purely on the players intelligence, enabling those with lower intelligence to quaff a brilliance potion if necessary to identify some of the harder items. But I'm not talking about scrolls being lost when failing, like they were long ago. If you attempt to identify something that's out of your league, the game will tell you that you aren't yet smart enough to do that, but the identify scroll will remain in your inventory. 
 
 There will be more rare and super rare items, both good and bad, that will be more difficult to identify than normal. Super rare potions and scrolls, as well as unique weapons and armour. They would be infrequent enough not to cause a nuisance, but rewarding enough to be worth some effort to unlock their awesomeness. Identify scrolls will also be less common, forcing the player to consider carefully how to best use them. Do I read-id all my scrolls, but use ID scrolls on my potions? Or do I save the ID scrolls for more exotic items and quaff-id the potions too? Things should be balanced closely enough that there isn't a trivial solution to those questions. It should vary based on character combo and the various random circumstances that happen. This also increases the value of alternative forms of identification, such as Ash's powers, and the Djinni's native "insight" mutation, or even the rare chance that a non-djinni could get that mutation. 
