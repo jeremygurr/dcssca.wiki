@@ -32,16 +32,17 @@ Spell magic costs will be changed to be geometric instead of linear
 
 Of course players would have 10 times more magic capacity in this new system, so 403 points here would be the same as 40 points in the old system. Then they would be adjusted according to spellcasting skill. 0 spellcasting skill would require the base cost of a spell. 
 
-Cost of a level 9 spell at 
+Cost of a level 9 spell at
+ 
     0 spellcasting: 403
     1 spellcasting: 376
     2 spellcasting: 351
     5 spellcasting: 285
-   10 spellcasting: 202
-   15 spellcasting: 143
-   20 spellcasting: 101
-   25 spellcasting: 71
-   30 spellcasting: 50
+    10 spellcasting: 202
+    15 spellcasting: 143
+    20 spellcasting: 101
+    25 spellcasting: 71
+    30 spellcasting: 50
 
 This also allows us to more clearly vary costs for different kinds of spells. Currently transmutation spells cost 3 times as much to cast, because they last indefinitely, so after this change is made, the different spell costs will show up in the spell list menu. 
 
