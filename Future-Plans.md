@@ -400,3 +400,16 @@ Notice how at any position along the scale, incrementing the factors by one or t
 For me I pretty much ignore traps, almost all of the time. They just don't impact my game very much. There's got to be something that can be done to either make traps more interesting and meaningful, or remove them entirely. 
 
 Teleportation traps are useful and interesting, as well as shaft traps. So they can stay as is. I'm not sure about the rest though...
+
+## Score changes
+
+Scoring should be based purely on runes obtained and difficulty level, not on speed or kills or anything else. Since each additional rune picked up makes the orb ascension more difficult, it means much more for a player to beat the game with 5 runes instead of 3. Each player will have a total score, based on the highest score of each species played. So to have the highest possible score, a player must win 15 runes with each of the species on hard mode. The game will be calibrated to the point where a 15 rune win with even the easiest species on hard mode would be a legendary feat that few would accomplish. And to be able to do it with all species should be something people spend years trying to achieve. 
+
+Winning with 12 runes on easy mode would give the same score (and should be roughly as difficult) as winning with 3 runes on normal mode. Winning with 12 runes on normal mode should be as difficult as winning with 3 runes on hard mode, and the score will reflect this. 
+
+So a 3 rune win on easy mode would produce 3 points for the player. Then if with a different species they do a 3 rune win on normal mode, that win produces 3 x 4 = 12 points, which is added to the 3 points of their easy mode win, giving that player a total of 15 points. A 3 rune hard mode win would give 48 points for each species. A 15 rune hard mode win would give 15 x 4 x 4 = 240 points. Maximum possible score then would be 30 species x 15 runes x 4 x 4 = 7200 points. 
+
+Games that are too old (played on too different of a game version, where the rules were significantly different, and so can't fairly be compared to modern games), would expire, and the win would have to be achieved again to count. Maybe somewhere between 1 and 3 years?
+
+Streaks and speed runs would have their own scoreboards, and be only scored and compared to others in the same category. Maybe to facilitate this, the game itself can award multiple scores, one for getting runes, and one for speed runs. Streaks can just be pulled from a database. 
+
