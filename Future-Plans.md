@@ -62,6 +62,24 @@ Note: you will not be able to eat in the middle of a battle any more, so prepare
 
 For normal mode, one "up" stairs will be taken away once orb is picked up. For hard mode, two up stairs will be removed. One way upstairs are left in place, still providing more than one way up.
 
+## Elemental distinction
+
+(Some of this crawl already has, it's just all laid out in this form for completeness)
+
+I'd like to see more distinct differences between the elemental magics. 
+
+Electric attacks should not be dodgeable, and can penetrate multiple enemies and bounce off walls. Although it is logical that electric attacks would also bypass armour, that is too much. Rarely do monsters resist this.
+
+Ice attacks should bypass armour and have a chance of slowing the attacker (any attacker not cold resistant, not just reptiles). Monsters are often resistant to this.
+
+Poison attacks are all about lingering damage, or confusing effects. Monsters are often resistant to this.
+
+Acid attacks are about degrading armour or weapon effectiveness. Rarely do monsters resist this.
+
+Earth attacks should be good against heavy armour, with slow, powerful blows, although they are more easily dodged, have a chance to stun the target, and are not resistible. 
+
+Fire damage should be distinct from these others. It can be resisted by armour, can be dodged, and elemental resistance to it isn't hard to come by. Maybe it just does more immediate damage than the other elements. Would be nice to find a more distinguishing characteristic though.
+
 ## More intuitive auto-pickup mechanism
 
 The current auto-pickup menu and options in the rc file are both not powerful enough to avoid some awkwardness and inconvenience, and also somewhat hard to understand and use for new players. The problem is that what I want to autopickup varies based on my character combo and the stage of the game I'm in at the time. So I pull up the autopickup menu a few times to set things up. That part isn't too bad, but what if I want to pick up any long swords, but leave behind other weapons? What if I'm okay with picking up cursed weapons, or what if I'm not? There is no way to set that now, so I have to either pick up all weapons, or manually move over to any weapons and pick them up, which causes me to often miss items of value in some cases. Or what if you only want to pick up artifact armour, ignoring the rest?
