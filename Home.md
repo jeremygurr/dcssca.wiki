@@ -5,4 +5,4 @@ This is a highly experimental crawl fork intended to be a playground for trying 
 
 This will probably eventually get refined enough to become a decent standalone game in it's own right. It will take a lot of testing and refinement to get there though.
 
-[[Future Plans]]
+There is a FUTURE.md file in the same place as the README.md file in the repository that will explain in detail what kinds of things I'm planning on implementing in the future. 
