@@ -1,6 +1,6 @@
-(we apologize for our terribly unfinished wiki.)
-(this is sorta the "main page" for now.)
-(check out these nifty species by playing at <http://crawl.homedns.org/crawl#lobby>)
+(_we apologize for our terribly unfinished wiki_.)
+(_this is sorta the "main page" for now_.)
+(_check out these nifty species by playing at_ <http://crawl.homedns.org/crawl#lobby>)
 
 ## Species Found Only in Circus
 
