@@ -5,5 +5,9 @@
 ---
 ## Significantly Altered Races
 
+[[Kobold]] - [[Human]] - [[Vine Stalker]] - [[Felid]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]]
+
 ---
-## Races with Few Changed
+## Races with Few Changes (or unaltered)
+
+[[High Elf]] - [[Deep Elf]] - [[Demigod]] - [[Hill Orc]] - [[Minotaur]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - 
