@@ -1,13 +1,13 @@
 ## Unique Circus Races
 
-[[Lava Orc]] -  [[Djinn]]   - [[Slimeoid]] - [[Sludge Elf]] 
+[[Lava Orc]] -  [[Djinn]]   - [[Moon Troll]] - [[Sludge Elf]] 
 
 ---
 ## Significantly Altered Races
 
-[[Kobold]] - [[Human]] - [[Vine Stalker]] - [[Felid]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]]
+[[Kobold]] - [[Ghoul]] - [[Human]] - [[Vine Stalker]] - [[Felid]] - [[Halfling]] - [[Formicid]] - [[Deep Dwarf]] - [[Tengu]] - [[Draconian]]
 
 ---
 ## Races with Few Changes (or unaltered)
 
-[[High Elf]] - [[Deep Elf]] - [[Demigod]] - [[Hill Orc]] - [[Minotaur]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - [[]] - 
+[[High Elf]] - [[Deep Elf]] - [[Demigod]] - [[Hill Orc]] - [[Minotaur]] - [[Centaur]] - [[Spriggan]] - [[Gargoyle]] - [[Mummy]] - [[Vampire]] - [[Merfolk]] - [[Naga]] - [[Cave Troll]] - [[Ogre]] - [[Demonspawn]] - [[Octopode]] - [[]] - 
