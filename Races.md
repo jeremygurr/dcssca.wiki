@@ -1,5 +1,9 @@
 ## Unique Circus Races
 
-## Altered Races
+``[Lava Orc] -  [Djinn]   -  [Slime]   - [Sludge Elf] - ``
 
-## Unchanged Races
+---
+## Significantly Altered Races
+
+---
+## Races with Few Changed
