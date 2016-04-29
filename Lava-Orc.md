@@ -31,9 +31,12 @@
 
 `Damage...||................................................Dmg attacker..Fire Aura`
 
+'Penalty..||.......................Weakened Ice Magic..Weakened Ice Magic.No Scrolls`
+
 ### Assorted Tips, Recommendations, and Suggestions
 
 * Good at fire magic and earth magic
 * Seriously don't use ice magic, that's silly
 * 1-handed weapons do less damage than 2-handed weapons, but your fire aura and ability to burn attackers can make up for it
-* Try to get some cold resistance if you can. Heating up and gaining racial rC- just in time for an opponent's ice attack really hurts.
+* Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for an opponent's ice attack really hurts.
+* Fighting in lava is generally awesome, you don't have to worry about cooling off and losing temperature bonuses, however note you can't read scrolls while at maximum temperature.
