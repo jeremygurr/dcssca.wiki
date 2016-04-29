@@ -3,7 +3,7 @@
 
 ## Species Found Only in Circus
 
-(several of these have been brought back from old experiments in original Crawl)
+(_several of these existed in older versions of Crawl, but were removed or unfinished_)
 
 [[Lava Orc]] -  [[Djinn]]   - [[Moon Troll]] - [[Sludge Elf]] 
 
