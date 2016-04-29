@@ -5,7 +5,7 @@ Press lowercase "i" to open your main inventory, and uppercase "I" to open your 
 
 Chopping and hunger are no longer something you have to worry about!
 
-Some of the most exciting changes can be found in our [[Species]] section! Try a kobold - it's a wild ride.
+Some of the most exciting changes can be found in our [[Species]] section! Humans are much less boring, and halflings are a little bit magical. Try a kobold - it's a wild ride!
 
 Another important thing to know about are the [[Effort modes]] that you can use to run faster, hit harder, or sneak past danger, at the cost of your limited stamina pool.
 
