@@ -1,4 +1,4 @@
-##Dungeon Crawl Stone Soup - _Circus Animals edition_
+#Dungeon Crawl Stone Soup - _Circus Animals edition_
 
 ###Overview
 Press lowercase "i" to open your main inventory, and uppercase "I" to open your consumables inventory. Spell details have been moved to the lowercase "s" key. Waiting can still be done with ".", "5", or "Numpad 5".
