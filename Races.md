@@ -1,4 +1,6 @@
-## Unique Circus Races
+## Races Found Only in Circus
+
+(several of these have been resurrected and fixed up from prior experiments in originan Crawl)
 
 [[Lava Orc]] -  [[Djinn]]   - [[Moon Troll]] - [[Sludge Elf]] 
 
