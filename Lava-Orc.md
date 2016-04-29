@@ -4,6 +4,7 @@
 * At medium temperatures, Lava Orcs gain a power boost to Earth and Fire spells, a penalty to Ice spells, and normal movement speed, but the stony skin bonus is lost temporarily.
 * At higher temperatures, Lava Orcs keep all the benefits of medium temperatures, as well as dealing AC-ignoring damage to melee attackers and a fire aura. They move faster than normal (as fast as a [[Centaur]]), but only while using [[Power mode]].
 * At all temperatures, Lava Orcs are resistant to fire damage, and can instantly superheat to maximum temperature when standing in lava or berserking.
+* **Cannot read scrolls** when at maximum temperature.
 * Capable of worshiping Beogh. Lava Orcs encountering an orc priest are offered the chance to convert to Beogh on the spot.
 * Hill Orcs have a base Strength of 10, Intelligence of 8 and Dexterity of 6 (before Background modifiers) and have normal base magic points.
 * Capable of casting damaging ice spells, but most Ice-based self buffs are either uncastable, or will melt off at high temperatures.
@@ -35,8 +36,9 @@
 
 ### Assorted Tips, Recommendations, and Suggestions
 
-* Good at fire magic and earth magic
-* Seriously don't use ice magic, that's silly
+* Good at fire magic and earth magic. A low spellcasting aptitude makes it difficult to dabble in a wide variety of spell schools.
+* Seriously don't use ice magic, it's silly and bad
 * 1-handed weapons do less damage than 2-handed weapons, but your fire aura and ability to burn attackers can make up for it
 * Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for an opponent's ice attack really hurts.
 * Fighting in lava is generally awesome, you don't have to worry about cooling off and losing temperature bonuses, however note you can't read scrolls while at maximum temperature.
+* Plan ahead for your occasional inability to read scrolls. Break line of sight by stepping around a corner so that your orc can calm down and cool off.
