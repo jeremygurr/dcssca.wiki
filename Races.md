@@ -1,6 +1,6 @@
 ## Races Found Only in Circus
 
-(several of these have been resurrected and fixed up from prior experiments in originan Crawl)
+(several of these have been brought back from old experiments in original Crawl)
 
 [[Lava Orc]] -  [[Djinn]]   - [[Moon Troll]] - [[Sludge Elf]] 
 
