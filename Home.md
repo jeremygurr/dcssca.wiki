@@ -11,4 +11,4 @@ Another important thing to know about are the [[Effort modes]] that you can use 
 
 This will probably eventually get refined enough to become a decent standalone game in it's own right. It will take a lot of testing and refinement to get there though.
 
-There is a FUTURE.md file in the same place as the README.md file in the repository that will explain in detail what kinds of things I'm planning on implementing in the future. 
+There is a [Future.md](https://github.com/jeremygurr/dcssca/blob/master/FUTURE.md) file in the same place as the [Readme.md](https://github.com/jeremygurr/dcssca/blob/master/README.md) file in the repository that will explain in detail what kinds of things I'm planning on implementing in the future. 
