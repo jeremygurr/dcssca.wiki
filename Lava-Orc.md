@@ -9,6 +9,7 @@
 * Capable of worshiping Beogh. Lava Orcs encountering an orc priest are offered the chance to convert to Beogh on the spot.
 * Hill Orcs have a base Strength of 10, Intelligence of 8 and Dexterity of 6 (before Background modifiers) and have normal base magic points.
 * Capable of casting damaging ice spells, but most Ice-based self buffs are either uncastable, or will melt off at high temperatures.
+* Aptitudes (subject to change) can be seen [here](https://github.com/jeremygurr/dcssca/blob/f48ba7ffe47f531afbc6794e1439f4e55a04edfb/crawl-ref/source/aptitudes.h#L245).
 
 ### Level Bonuses
 
