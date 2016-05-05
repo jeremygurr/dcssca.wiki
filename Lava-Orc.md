@@ -1,5 +1,6 @@
 ### Innate Abilities
 
+* Your temperature rises as you see more dangerous monsters. ([Tension](http://crawl.chaosforge.org/Tension))
 * At lower temperatures, Lava Orcs have stony skin (a racial AC bonus) and move slowly.
 * At medium temperatures, Lava Orcs gain a power boost to Earth and Fire spells, a penalty to Ice spells, and normal movement speed, but the stony skin bonus is lost temporarily.
 * At higher temperatures, Lava Orcs keep all the benefits of medium temperatures, as well as dealing AC-ignoring damage to melee attackers and a fire aura. They move faster than normal (as fast as a [[Centaur]]), but only while using [[Power mode]].
@@ -32,13 +33,13 @@
 
 `Damage...||................................................Dmg attacker..Fire Aura`
 
-'Penalty..||.......................Weakened Ice Magic..Weakened Ice Magic.No Scrolls`
+`Penalty..||.......................Weakened Ice Magic..Weakened Ice Mag..No Scrolls`
 
 ### Assorted Tips, Recommendations, and Suggestions
 
 * Good at fire magic and earth magic. A low spellcasting aptitude makes it difficult to dabble in a wide variety of spell schools.
 * Seriously don't use ice magic, it's silly and bad
-* 1-handed weapons do less damage than 2-handed weapons, but your fire aura and ability to burn attackers can make up for it
+* 1-handed weapons are generally considered by most players to be worse than 2-handed weapons, but your fire aura and ability to burn attackers can make up for it
 * Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for an opponent's ice attack really hurts.
 * Fighting in lava is generally awesome, you don't have to worry about cooling off and losing temperature bonuses, however note you can't read scrolls while at maximum temperature.
 * Plan ahead for your occasional inability to read scrolls. Break line of sight by stepping around a corner so that your orc can calm down and cool off.
