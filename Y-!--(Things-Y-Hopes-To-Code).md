@@ -11,3 +11,5 @@ DE are sneaky and nasty, and doing sneaky nasty things makes them feel better. t
 Sludge Elves are whatever. +1 AC while under the effects of a Charm? idk. whatever.
 
 Assess all race/role recommendations and weapon recommendations. Spreadsheet will help.
+
+Start many projects. Never finish them!
