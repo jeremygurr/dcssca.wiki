@@ -1,0 +1,13 @@
+Fewer conj spells, more other spells. create some new spells?
+
+Slimeoid race, Troglodyte race
+
+LO heat-vent
+
+HE gets 3 SP and 1 MP whenever they "dodge" well. count_action(CACT_DODGE, DODGE_EVASION), (ev_margin <= -12)
+
+DE are sneaky and nasty, and doing sneaky nasty things makes them feel better. they get 1 HP when they hit a stabbable opponent with a spell (sleeping, unaware, confused, etc) - might help with their late game survival problems, probably not though
+
+Sludge Elves are whatever. +1 AC while under the effects of a Charm? idk. whatever.
+
+Assess all race/role recommendations and weapon recommendations. Spreadsheet will help.
