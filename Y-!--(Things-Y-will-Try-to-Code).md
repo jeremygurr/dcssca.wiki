@@ -8,7 +8,7 @@ HE gets 3 SP and 1 MP whenever they "dodge" well. count_action(CACT_DODGE, DODGE
 
 DE are sneaky and nasty, and doing sneaky nasty things makes them feel better. they get 1 HP when they hit a stabbable opponent with a spell (sleeping, unaware, confused, etc) - might help with their late game survival problems, probably not though
 
-Sludge Elves are whatever. +1 AC while under the effects of a Charm? idk. whatever.
+Sludge Elves are whatever. +1 AC while under the effects of a Charm? idk. whatever. Boring. But wait? _"This is a somewhat degenerate species of Elves."_ - **MAYBE THEY'RE HALF ORCISH???** This could lead to a very minor apt tweak, but more importantly we could give them the Orcish species flag that allows subscriptions to Beogh.
 
 Assess all race/role recommendations and weapon recommendations. Spreadsheet will help.
 
