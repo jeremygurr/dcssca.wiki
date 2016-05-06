@@ -1,5 +1,3 @@
-##Djinn
-
 * Djinn were removed from vanilla crawl but are alive and well in DCSS-CA.
   +  Djinni can no longer read scrolls of any kind, even though they can use spell books.
   +  Since they can't read remove curse scrolls, cursed items are a much bigger deal for them. To mitigate this a little, they have a remove curse ability that costs one permanent MP.
