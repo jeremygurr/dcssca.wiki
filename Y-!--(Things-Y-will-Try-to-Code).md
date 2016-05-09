@@ -13,3 +13,7 @@ Sludge Elves are whatever. +1 AC while under the effects of a Charm? idk. whatev
 Assess all race/role recommendations and weapon recommendations. Spreadsheet will help.
 
 Start many projects. Never finish them!
+
+Appendage gives 3 t1 aux attacks instead of 1 t3. higher spellpower increases the muts' level. https://crawl.develz.org/tavern/viewtopic.php?p=214486
+
+fo auto-detect shafts (and don't fall in). https://crawl.develz.org/tavern/viewtopic.php?f=8&t=19860&sid=c8ad690a48fc410d9c57c0e78823209d
