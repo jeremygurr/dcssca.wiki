@@ -7,7 +7,7 @@
 * At all temperatures, Lava Orcs are resistant to fire damage, and can instantly superheat to maximum temperature when standing in lava or berserking.
 * **Cannot read scrolls** when at maximum temperature.
 * Capable of worshiping Beogh. Lava Orcs encountering an orc priest are offered the chance to convert to Beogh on the spot.
-* Hill Orcs have a base Strength of 10, Intelligence of 8 and Dexterity of 6 (before Background modifiers) and have normal base magic points.
+* Lava Orcs have a base Strength of 10, Intelligence of 8 and Dexterity of 6 (before Background modifiers) and have normal base magic points.
 * Capable of casting damaging ice spells, but most Ice-based self buffs are either uncastable, or will melt off at high temperatures.
 * Aptitudes (subject to change) can be seen [here](https://github.com/jeremygurr/dcssca/blob/f48ba7ffe47f531afbc6794e1439f4e55a04edfb/crawl-ref/source/aptitudes.h#L245).
 
@@ -23,15 +23,16 @@
 |_Temp_|**Minimum**|**Cool**|**Warm**|**Hot**|**On Fire**|**Maximum**|
 |:------:|:------:|:------:|:------:|:------:|:------:|:------:|
 |Resist  | rf+    | rf+    | rf++   |rf+++ / rC-|rf+++ / rC-|rf+++ / rC-|
-|Boost   |       |     |Earth/Fire  |Earth/Fire  |Earth/Fire  |Earth/Fire |
+|Magic Boost   |       |     |Earth/Fire  |Earth/Fire  |Earth/Fire  |Earth/Fire |
 |AC Bonus| 3 to 8 |   3 to 8 | 0  |    0  |    0     |  0 |
 |Movement| +1 (slower)| +1 aut | normal  | -1 (faster) |-1 aut  |  -1 aut |
 |Damage  |          ||||              Dmg attacker |Fire Aura |
-|Penalty |          |  | Weakened Ice| Weakened Ice | Weakened Ice  |No Scrolls |
+|Misc Penalty |          |  | Weakened Ice | Weakened Ice | Weakened Ice  |No Scrolls |
 
 ### Assorted Tips, Recommendations, and Suggestions
 
 * Great at fire magic and earth magic. However, a low spellcasting aptitude makes it difficult to dabble in many other spell schools.
+* The species works fine, great even, as a noncaster with just defenses, Invo, and a weapon.
 * Seriously don't use ice magic, it's silly and bad and you'll melt your own spells
 * 1-handed weapons are generally considered by most players to be worse than 2-handed weapons, but the Lava Orc fire aura and ability to burn attackers can make up for it
 * Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for a creature's ice attack really hurts.
