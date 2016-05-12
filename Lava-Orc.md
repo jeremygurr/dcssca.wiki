@@ -31,9 +31,9 @@
 
 ### Assorted Tips, Recommendations, and Suggestions
 
-* Good at fire magic and earth magic. A low spellcasting aptitude makes it difficult to dabble in a wide variety of spell schools.
-* Seriously don't use ice magic, it's silly and bad
-* 1-handed weapons are generally considered by most players to be worse than 2-handed weapons, but your fire aura and ability to burn attackers can make up for it
-* Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for an opponent's ice attack really hurts.
+* Great at fire magic and earth magic. However, a low spellcasting aptitude makes it difficult to dabble in many other spell schools.
+* Seriously don't use ice magic, it's silly and bad and you'll melt your own spells
+* 1-handed weapons are generally considered by most players to be worse than 2-handed weapons, but the Lava Orc fire aura and ability to burn attackers can make up for it
+* Try to get some cold resistance when you can. Heating up and gaining racial rC- just in time for a creature's ice attack really hurts.
 * Fighting in lava is generally awesome, you don't have to worry about cooling off and losing temperature bonuses, however note you can't read scrolls while at maximum temperature.
-* Plan ahead for your occasional inability to read scrolls. Break line of sight by stepping around a corner so that your orc can calm down and cool off.
+* Plan ahead for your occasional inability to read scrolls. Break line of sight by stepping around a corner so that your boiling orc can calm down and cool off.
