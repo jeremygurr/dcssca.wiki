@@ -10,7 +10,7 @@
 
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 | [[Kobold]] | [[Ghoul]] | [[Human]] | [[Vine Stalker]] | [[Felid]] |
- | [[Halfling]] | [[Formicid]] | [[Deep Dwarf]] | [[Tengu]] | [[Human]] |
+| [[Halfling]] | [[Formicid]] | [[Deep Dwarf]] | [[Tengu]] | [[Human]] |
 
 ---
 ## Species with Few Changes (or unaltered)
