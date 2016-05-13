@@ -1,7 +1,11 @@
-When you are not using any mode, your movement takes 1.1 turns per square, and your actions generally do not consume stamina. Press "e" or "E" to enter power or care mode, respectively.
+When you are not using any mode, your movements take 1.1 turns, and your actions generally consume little or no stamina points (SP).
 
-When you are in Power Mode, your weapon damage is increased by 33%, your spellpower is increased (which affects both damage as well as attempting to defeat MR), and your movement only takes 0.9 turns per square (in addition to being further modified by race, equipment, etc). Each action taken costs stamina.
+When you are in Power mode, you have higher weapon damage, wand damage, ability damage, and spellpower.
 
-When you are in Careful Mode, your stealth is doubled, your accuracy is increased by 50%, and your spell falure chance is reduced by 20%. Each action taken costs stamina.
+When you are in Focus mode, you have better stealth, accuracy, evasion, and spell success chance.
 
-Currently, entering either mode is free, but switching modes or exiting a mode costs you one turn. This is still under testing, and subject to change - keep an eye on [the readme](https://github.com/jeremygurr/dcssca/blob/master/README.md) or on [closed pull requests](https://github.com/jeremygurr/dcssca/pulls?q=is%3Apr+is%3Aclosed) if you wish to stay abreast of upcoming changes. 
+Escape mode increases your movement speed.
+
+Generally speaking, when a mode benefits you, it costs SP. In other words, using Power mode to attack costs stamina, but moving around does not, because Power mode doesn't affect movement.
+
+The effort modes are a new game system and as such, are subject to rapid changes, refinements, and improvements. Check the [changelog](https://github.com/jeremygurr/dcssca/blob/master/changelog-ca.txt) for the latest details on keybindings and the effects of effort modes.
