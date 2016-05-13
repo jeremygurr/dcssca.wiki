@@ -1,1 +1,0 @@
-See [FUTURE.md](https://github.com/jeremygurr/dcssca/blob/master/FUTURE.md) in the repository for this doc. Better that way, then you can easily see the diffs. As always if you want to discuss any item there, create an issue for it. 
