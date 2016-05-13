@@ -4,6 +4,6 @@ See [FUTURE.md](https://github.com/jeremygurr/dcssca/blob/master/FUTURE.md) to r
 
 Succinct changelog: https://github.com/jeremygurr/dcssca/blob/master/changelog-ca.txt
 
-General info about the fork: https://github.com/jeremygurr/dcssca/blob/master/README.md
+General info about the fork: [README.md](https://github.com/jeremygurr/dcssca/blob/master/README.md)
 
 Again, if you want to discuss anything, feel free to post an [issue](https://github.com/jeremygurr/dcssca/issues) for it. Have fun!
