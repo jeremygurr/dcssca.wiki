@@ -1,3 +1,5 @@
+xom does you a few times when found in an ecu vault
+
 be less vague about mv speed
 
 Fewer conj spells, more other spells. create some new spells?
